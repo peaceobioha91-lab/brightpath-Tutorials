@@ -14,12 +14,12 @@
 8. When stuck, ask questions early. Do not struggle alone.
 
 ## STATUS (update after every piece, then push)
-- **Current phase:** Phase 2 (complete)
-- **Done:** Phase 0 (planning files on GitHub); Phase 1 complete (Next.js/TypeScript/Tailwind hello page tested, pushed, and production-deployed); Phase 2 six-page skeleton implemented, tested, pushed, and production-verified in commit `7631880f8e1948b55d10d5357cd68199d65b1bf0`
-- **Last tool used:** v0
-- **Last push to GitHub:** Phase 2 implementation pushed to `main` in `peaceobioha91-lab/brightpath-Tutorials`; commit `7631880f8e1948b55d10d5357cd68199d65b1bf0`
+- **Current phase:** Phase 3 (in progress)
+- **Done:** Phase 0 (planning files on GitHub); Phase 1 complete (Next.js/TypeScript/Tailwind hello page tested, pushed, and production-deployed); Phase 2 six-page skeleton implemented, tested, pushed, and production-verified; Phase 3 Home section implemented locally and production-build checked
+- **Last tool used:** Codex
+- **Last push to GitHub:** documentation and design-guide update pushed to `main`; commit `a32fdb484b51f703f4744164ddc94b47046ce06a`. Phase 3 Home changes are local and ready for the user's push.
 - **Live link:** `https://brightpath-tutorials.vercel.app`; production deployment was READY and all six routes were opened and verified on 25 November 2026
-- **Notes for the next tool:** Phase 2 is complete. Approved monthly fees are synchronized across `PRD.md`, `CLAUDE.md`, `AGENTS.md` and `client-information.md`: JAMB Preparation ₦15,000, WAEC Preparation ₦30,000, Post-UTME Preparation ₦12,000. No Phase 3 content has been started; wait for the user to approve starting Phase 3.
+- **Notes for the next tool:** Phase 3 is in progress; Home is complete locally, build-checked, and ready for the user's GitHub push. Continue one section at a time from the next unticked item. Follow the updated lavender-and-purple `design.md`. Images are deferred until the core website is built. Approved monthly fees are synchronized across `PRD.md`, `CLAUDE.md`, `AGENTS.md` and `client-information.md`: JAMB Preparation ₦15,000, WAEC Preparation ₦30,000, Post-UTME Preparation ₦12,000.
 
 ## Tool-switch prompt (paste into a new tool)
 > Read PRD.md, design.md, CLAUDE.md and phases.md. Check STATUS to see where we stopped, update it, and continue with the next unticked item. Plan first and wait for my "go".
@@ -32,7 +32,7 @@
 
 ## Phase 0: Setup (DONE)
 - [x] GitHub repo `brightpath-Tutorials` with PRD.md, phases.md, design.md, CLAUDE.md, AGENTS.md, client-information.md
-- [ ] design.md updated to the purple and sky blue palette and committed on GitHub
+- [x] design.md updated to the purple and lavender palette, typography, and imagery guidance and committed on GitHub
 
 ## Phase 1: Hello world, live (DONE)
 - [x] Create the Next.js, TypeScript and Tailwind project (centered "BrightPath Tutorials" heading; production build and desktop/mobile browser checks passed)
@@ -47,10 +47,10 @@
 - [x] Pass production build, desktop/mobile layout, navigation, keyboard accessibility, contrast, and reduced-motion checks
 - [x] Push to the existing `main` branch and verify the deployed routes
 **Acceptance criteria:** all six routes load and connect through consistent navigation; the shared footer appears on every route; navigation works by keyboard and on mobile; no page overflow at 360px; fonts and tokens follow `design.md`; production build and accessibility checks pass; deployed routes are verified.
-**Before Phase 3:** approved fee guidance is synchronized across project documentation: JAMB Preparation ₦15,000 monthly, WAEC Preparation ₦30,000 monthly, and Post-UTME Preparation ₦12,000 monthly. Do not start Phase 3 until the user approves.
+**Phase 2 prerequisite (complete):** approved fee guidance is synchronized across project documentation: JAMB Preparation ₦15,000 monthly, WAEC Preparation ₦30,000 monthly, and Post-UTME Preparation ₦12,000 monthly. The user approved starting Phase 3.
 
 ## Phase 3: Content, one section at a time (push after each)
-- [ ] Home
+- [x] Home
 - [ ] About and How it works
 - [ ] Classes with fees (PRD 6.1) and subjects (6.3)
 - [ ] Timetable (6.2)
@@ -63,11 +63,12 @@
 - [ ] Enquiry form (fields in PRD 7; destination is a config value)
 **Checklist:** both work on a phone; thank-you message shows.
 
-## Phase 5: AI images (extra points for generated images)
-- [ ] Write 4 prompts in one consistent style, using the purple and sky blue brand colours; save in `image-prompts.md`
-- [ ] Generate hero + 3 class images (for example with Gemini); keep file sizes small
-- [ ] Add with alt text; push, confirm live
-**Checklist:** same style on all 4; Nigerian setting; page still loads fast.
+## Phase 5: Imagery (deferred until the core website is built)
+Revisit this phase with the user before choosing or adding imagery, as required by `design.md`.
+- [ ] If approved, define the image approach and prompt plan using Deep Purple, Lavender, White and sparing Gold; save prompts in `image-prompts.md`
+- [ ] If approved, create or source the planned assets and keep file sizes small
+- [ ] Add approved images with alt text; push and confirm live
+**Checklist:** imagery follows `design.md`, does not imply fictional students or tutors are real, and the page still loads fast.
 
 ## Phase 6: Chatbot (Chatbase, about 10 minutes)
 - [ ] Write `chatbot-faq.md` from PRD section 8 using only documented facts

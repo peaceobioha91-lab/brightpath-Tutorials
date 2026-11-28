@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { BrandMark } from './brand-mark'
 import { siteNavigationLinks } from './site-navigation-links'
 
 export function SiteFooter() {
@@ -6,9 +7,7 @@ export function SiteFooter() {
     <footer className="site-footer">
       <div className="site-footer__inner">
         <Link className="site-footer__brand" href="/" aria-label="BrightPath Tutorials home">
-          <span className="site-footer__brand-mark" aria-hidden="true">
-            B
-          </span>
+          <BrandMark className="site-footer__brand-mark" />
           <span>BrightPath Tutorials</span>
         </Link>
 

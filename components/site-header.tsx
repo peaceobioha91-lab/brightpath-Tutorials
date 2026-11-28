@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useRef, useState, type KeyboardEvent } from 'react'
+import { BrandMark } from './brand-mark'
 import { siteNavigationLinks } from './site-navigation-links'
 
 export function SiteHeader() {
@@ -21,9 +22,7 @@ export function SiteHeader() {
     <header className="site-header" onKeyDown={handleHeaderKeyDown}>
       <div className="site-header__inner">
         <Link className="site-brand" href="/" aria-label="BrightPath Tutorials home">
-          <span className="site-brand__mark" aria-hidden="true">
-            B
-          </span>
+          <BrandMark className="site-brand__mark" />
           <span>BrightPath Tutorials</span>
         </Link>
 

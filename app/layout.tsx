@@ -1,19 +1,13 @@
-import { Bricolage_Grotesque, Nunito_Sans } from 'next/font/google'
+import { Geist } from 'next/font/google'
 import type { Metadata } from 'next'
 import { SiteFooter } from '../components/site-footer'
 import { SiteHeader } from '../components/site-header'
 import './globals.css'
 
-const headingFont = Bricolage_Grotesque({
+const sansFont = Geist({
   subsets: ['latin'],
-  weight: ['700'],
-  variable: '--font-bricolage-grotesque',
-})
-
-const bodyFont = Nunito_Sans({
-  subsets: ['latin'],
-  weight: ['400', '600', '700'],
-  variable: '--font-nunito-sans',
+  weight: 'variable',
+  variable: '--font-geist-sans',
 })
 
 export const metadata: Metadata = {
@@ -31,7 +25,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${headingFont.variable} ${bodyFont.variable}`}>
+      <body className={sansFont.variable}>
         <a className="skip-link" href="#main-content">
           Skip to content
         </a>
