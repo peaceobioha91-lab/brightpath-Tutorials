@@ -806,6 +806,135 @@
   background: var(--lilac-paper);
 }
 
+.programmes-container {
+  width: min(100% - 2rem, 80rem);
+  margin-inline: auto;
+  padding-block: var(--space-4) var(--space-5);
+}
+
+.programmes-hero {
+  max-width: 72rem;
+  margin-bottom: var(--space-4);
+  border: 1px solid var(--soft-lavender);
+  border-radius: 1rem;
+  background: var(--lilac-paper);
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+}
+
+.programmes-hero h1 {
+  max-width: 19ch;
+  font-size: clamp(var(--type-h1), 5vw, 3rem);
+  text-wrap: balance;
+}
+
+.programmes-hero > p:not(.home-eyebrow) {
+  max-width: 64ch;
+  margin: var(--space-2) 0 var(--space-3);
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  line-height: 1.6;
+}
+
+.programmes-grid {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.programme-card {
+  min-width: 0;
+  border: 1px solid var(--soft-lavender);
+  border-radius: var(--radius-card);
+  background: var(--chalk);
+  padding: clamp(1rem, 3vw, 1.5rem);
+  scroll-margin-top: 6rem;
+}
+
+.programme-card--featured {
+  background: var(--lilac-paper);
+}
+
+.programme-card__eyebrow {
+  margin: 0 0 var(--space-1);
+  color: var(--gold);
+  font-size: var(--type-small);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.programme-card h2 {
+  font-size: clamp(var(--type-h2), 3vw, 1.875rem);
+  text-wrap: balance;
+}
+
+.programme-facts {
+  display: grid;
+  gap: 0.25rem;
+  margin: var(--space-2) 0 0;
+  border-block: 1px solid var(--soft-lavender);
+  padding-block: 0.625rem;
+}
+
+.programme-facts > div {
+  display: flex;
+  min-height: 2.25rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-1);
+}
+
+.programme-facts dt {
+  font-size: 0.9375rem;
+}
+
+.programme-facts dd {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  text-align: right;
+}
+
+.programme-subjects {
+  margin-top: var(--space-2);
+}
+
+.programme-subjects h3 {
+  font-size: var(--type-h3);
+}
+
+.programme-subjects p {
+  margin: 0.375rem 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.programme-subject-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.375rem 1rem;
+  margin: var(--space-1) 0 0;
+  padding-left: 1.25rem;
+  font-size: 0.9375rem;
+}
+
+.programme-subject-list li {
+  padding-left: 0.125rem;
+}
+
+.programme-note {
+  margin: var(--space-2) 0 0;
+  border-left: 4px solid var(--gold);
+  background: var(--chalk);
+  padding: 0.75rem;
+  font-size: 0.9375rem;
+}
+
+.programmes-footer-note {
+  max-width: 70ch;
+  margin: var(--space-3) 0 0;
+  color: var(--deep-purple);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
 @media (min-width: 48rem) {
   .home-hero {
     grid-template-columns: minmax(0, 1.1fr) minmax(20rem, 0.9fr);
@@ -821,6 +950,14 @@
 
   .about-learning-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .programmes-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .programme-card:last-child {
+    grid-column: 1 / -1;
   }
 
   .page-section-list {
@@ -839,6 +976,17 @@
   .site-footer__nav-list {
     grid-template-columns: repeat(3, max-content);
     gap: 0.25rem 0.5rem;
+  }
+}
+
+@media (min-width: 72rem) {
+  .programmes-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  .programme-card:last-child {
+    grid-column: auto;
   }
 }
 
