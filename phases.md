@@ -15,11 +15,11 @@
 
 ## STATUS (update after every piece, then push)
 - **Current phase:** Phase 3 (in progress)
-- **Done:** Phase 0 (planning files on GitHub); Phase 1 complete (Next.js/TypeScript/Tailwind hello page tested, pushed, and production-deployed); Phase 2 six-page skeleton implemented, tested, pushed, and production-verified; Phase 3 Home, About/How it works, Classes with fees and subjects, and Timetable implemented and production-build checked
+- **Done:** Phase 0 (planning files on GitHub); Phase 1 complete (Next.js/TypeScript/Tailwind hello page tested, pushed, and production-deployed); Phase 2 six-page skeleton implemented, tested, pushed, and production-verified; Phase 3 Home, About/How it works, Classes with fees and subjects, and Timetable implemented, production-build checked, pushed, and deployed
 - **Last tool used:** Codex
-- **Last push to GitHub:** Phase 3 Classes, fees and subjects pushed to `main`; commit `60ad658a84dfcfe5b1339e34c16eb47d2027fd30`. The Timetable section is build-checked and ready for its push.
-- **Live link:** `https://brightpath-tutorials.vercel.app`; homepage, About and Programmes pages were verified in production on 28 November 2026. All six routes were previously opened and verified on 25 November 2026.
-- **Notes for the next tool:** Phase 3 is in progress; Home, About/How it works, and Classes with fees and subjects are production-deployed. Timetable is implemented and production-build checked; deploy this section, then continue to Teachers. Follow the updated lavender-and-purple `design.md`. Images are deferred until the core website is built. Approved monthly fees are synchronized across `PRD.md`, `CLAUDE.md`, `AGENTS.md` and `client-information.md`: JAMB Preparation ₦15,000, WAEC Preparation ₦30,000, Post-UTME Preparation ₦12,000.
+- **Last push to GitHub:** Phase 3 Timetable pushed to `main`; commit `4841f91`. Vercel production deployment succeeded.
+- **Live link:** `https://brightpath-tutorials.vercel.app`; homepage, About, Programmes and Timetable pages were verified in production on 30 November 2026. All six routes were previously opened and verified on 25 November 2026.
+- **Notes for the next tool:** Phase 3 is in progress; Home, About/How it works, Classes with fees and subjects, and Timetable are production-deployed. Continue with Teachers. Follow the updated lavender-and-purple `design.md`. Images are deferred until the core website is built. Approved monthly fees are synchronized across `PRD.md`, `CLAUDE.md`, `AGENTS.md` and `client-information.md`: JAMB Preparation ₦15,000, WAEC Preparation ₦30,000, Post-UTME Preparation ₦12,000.
 
 ## Tool-switch prompt (paste into a new tool)
 > Read PRD.md, design.md, CLAUDE.md and phases.md. Check STATUS to see where we stopped, update it, and continue with the next unticked item. Plan first and wait for my "go".
