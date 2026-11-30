@@ -17,9 +17,9 @@
 - **Current phase:** Phase 4 (Register button only; enquiry form deferred)
 - **Done:** Phase 0 (planning files on GitHub); Phase 1 complete (Next.js/TypeScript/Tailwind hello page tested, pushed, and production-deployed); Phase 2 six-page skeleton implemented, tested, pushed, and production-verified; Phase 3 content implemented and deployed; Phase 4 shared Register button implemented on the homepage, navigation, and footer, with the form explicitly deferred
 - **Last tool used:** Codex
-- **Last push to GitHub:** Phase 4 Register button source is in commit `5295786`; tracker correction is in commit `4b5b212`. The user set the WhatsApp environment variable in Vercel; the live homepage now shows the active `wa.me` link with the requested message. Phone test is pending.
+- **Last push to GitHub:** Register button source is in commit `5295786`; the Visit us WhatsApp contact update is build-verified locally and pending push/deployment. The user set the WhatsApp environment variable in Vercel and confirmed the Register link opens WhatsApp with its message on a phone. The live homepage link was verified on 30 November 2026.
 - **Live link:** `https://brightpath-tutorials.vercel.app`; the homepage Register link was verified in production on 30 November 2026. Homepage, About, Programmes, Timetable, Teachers, and Contact were also verified in production on 30 November 2026. All six original routes were previously opened and verified on 25 November 2026.
-- **Notes for the next tool:** The user authorized Phase 4's Register button only; the enquiry form is deferred for later and must not be added yet. The shared button and FAQ update are in GitHub commit `5295786`. The number is in ignored local `.env.local` and in the user's Vercel environment settings; do not put it in tracked files. Production build passed and the live homepage has the active WhatsApp URL. Complete the phone test and obtain the user's Phase 4 checklist tick before starting Phase 5. Phase 5 is imagery; review its scope and approach with the user before sourcing or creating assets, as required by `design.md`. Follow `design.md`. Approved monthly fees are synchronized across project documentation.
+- **Notes for the next tool:** The user authorized Phase 4's Register button only; the enquiry form is deferred for later and must not be added yet. The shared button and FAQ update are in GitHub commit `5295786`. The WhatsApp number is in ignored local `.env.local` and the user's Vercel settings; never put it in tracked files. The user confirmed the button works on a phone. The shared Visit us footer is being updated to display a WhatsApp chat link and number from the environment variable; this change passed a production build locally and needs push/deployment verification. Phase 5 is imagery; review scope and approach with the user before sourcing or creating assets, as required by `design.md`. Follow `design.md`. Approved monthly fees are synchronized across project documentation.
 
 ## Tool-switch prompt (paste into a new tool)
 > Read PRD.md, design.md, CLAUDE.md and phases.md. Check STATUS to see where we stopped, update it, and continue with the next unticked item. Plan first and wait for my "go".
@@ -59,7 +59,7 @@
 **Checklist:** every fact matches PRD section 6; JAMB exclusions respected; no invented facts; no fee disclaimers.
 
 ## Phase 4: Register button and enquiry form
-- [ ] Register button opens WhatsApp with the approved prefilled message using `NEXT_PUBLIC_WHATSAPP_NUMBER` (live link verified; phone test pending)
+- [x] Register button opens WhatsApp with the approved prefilled message using `NEXT_PUBLIC_WHATSAPP_NUMBER` (production link and phone test confirmed by user)
 - [ ] Enquiry form (explicitly deferred by user; do not build until requested)
 **Checklist:** Register button opens WhatsApp correctly on a phone; the enquiry form remains a later addition.
 

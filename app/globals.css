@@ -1522,6 +1522,16 @@
   line-height: 1.5;
 }
 
+.site-footer__contact-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  color: var(--chalk);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 .site-footer__register {
   margin-top: 1rem;
 }

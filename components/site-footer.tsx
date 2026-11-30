@@ -4,6 +4,9 @@ import { RegisterLink } from './register-link'
 import { siteNavigationLinks } from './site-navigation-links'
 
 export function SiteFooter() {
+  const whatsappNumber = (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? '').replace(/\D/g, '')
+  const hasWhatsAppNumber = whatsappNumber.length >= 7 && whatsappNumber.length <= 15
+
   return (
     <footer className="site-footer">
       <div className="site-footer__inner">
@@ -16,7 +19,24 @@ export function SiteFooter() {
           <h2>Visit us</h2>
           <address>Opposite St. Patrick Catholic Church, Uwasota, Benin City, Edo State, Nigeria.</address>
           <p>Administrative replies: weekday mornings.</p>
-          <p>Phone, WhatsApp and email details: to be confirmed.</p>
+          {hasWhatsAppNumber ? (
+            <>
+              <p>
+                WhatsApp:{' '}
+                <a
+                  className="site-footer__contact-link"
+                  href={`https://wa.me/${whatsappNumber}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  +{whatsappNumber}
+                </a>
+              </p>
+              <p>Phone and email details: to be confirmed.</p>
+            </>
+          ) : (
+            <p>Phone, WhatsApp and email details: to be confirmed.</p>
+          )}
           <RegisterLink className="site-footer__register" />
         </div>
 
