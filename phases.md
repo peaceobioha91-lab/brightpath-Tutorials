@@ -14,12 +14,12 @@
 8. When stuck, ask questions early. Do not struggle alone.
 
 ## STATUS (update after every piece, then push)
-- **Current phase:** Phase 4 (Register button only; enquiry form deferred)
-- **Done:** Phase 0 (planning files on GitHub); Phase 1 complete (Next.js/TypeScript/Tailwind hello page tested, pushed, and production-deployed); Phase 2 six-page skeleton implemented, tested, pushed, and production-verified; Phase 3 content implemented and deployed; Phase 4 shared Register button implemented on the homepage, navigation, and footer, with the form explicitly deferred
+- **Current phase:** Phase 5 (imagery approach review)
+- **Done:** Phase 0 (planning files on GitHub); Phase 1 complete (Next.js/TypeScript/Tailwind hello page tested, pushed, and production-deployed); Phase 2 six-page skeleton implemented, tested, pushed, and production-verified; Phase 3 content implemented and deployed; Phase 4 Register button deployed and phone-tested; enquiry form explicitly deferred to a later extra
 - **Last tool used:** Codex
 - **Last push to GitHub:** Phase 4 Visit us footer update pushed in commit `4e68bf2`; Vercel deployment and live footer verified on 30 November 2026. The user set the WhatsApp environment variable in Vercel and confirmed the Register link opens WhatsApp with its message on a phone.
 - **Live link:** `https://brightpath-tutorials.vercel.app`; homepage Register link and Visit us WhatsApp contact verified in production on 30 November 2026. Homepage, About, Programmes, Timetable, Teachers, and Contact were also verified in production on 30 November 2026. All six original routes were previously opened and verified on 25 November 2026.
-- **Notes for the next tool:** The Register button implementation, live link, footer WhatsApp contact, and user's phone test are complete. The user deferred the enquiry form to a later extra; do not add it now. The number is in ignored local `.env.local` and Vercel, never tracked files. Phase 5 is imagery; review scope and approach with the user before sourcing or creating assets, as required by `design.md`. Do not add imagery until the user approves the approach. Follow `design.md`. Approved monthly fees are synchronized across project documentation.
+- **Notes for the next tool:** Phase 5 is now active for imagery approach review. First propose which page areas need visuals and a suitable style. The user deferred the enquiry form to a later extra; do not add it now. The WhatsApp number is in ignored local `.env.local` and Vercel, never tracked files. Follow `design.md`: do not source, create, or add imagery until the user approves the approach; never imply AI images show real students or tutors. Use the imagegen skill if image generation is approved. Approved monthly fees are synchronized across project documentation.
 
 ## Tool-switch prompt (paste into a new tool)
 > Read PRD.md, design.md, CLAUDE.md and phases.md. Check STATUS to see where we stopped, update it, and continue with the next unticked item. Plan first and wait for my "go".
