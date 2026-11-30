@@ -15,11 +15,11 @@
 
 ## STATUS (update after every piece, then push)
 - **Current phase:** Phase 3 (in progress)
-- **Done:** Phase 0 (planning files on GitHub); Phase 1 complete (Next.js/TypeScript/Tailwind hello page tested, pushed, and production-deployed); Phase 2 six-page skeleton implemented, tested, pushed, and production-verified; Phase 3 Home, About/How it works, Classes with fees and subjects, Timetable, and Teachers implemented, production-build checked, pushed, and deployed
+- **Done:** Phase 0 (planning files on GitHub); Phase 1 complete (Next.js/TypeScript/Tailwind hello page tested, pushed, and production-deployed); Phase 2 six-page skeleton implemented, tested, pushed, and production-verified; Phase 3 Home, About/How it works, Classes with fees and subjects, Timetable, Teachers, and Past results note/FAQ/Location/footer implemented and production-build checked; final Phase 3 checklist is ready for user review
 - **Last tool used:** Codex
-- **Last push to GitHub:** Phase 3 Teachers page pushed to `main`; commit `6127345`. Vercel production deployment succeeded.
+- **Last push to GitHub:** Phase 3 Contact/FAQ/Location/footer section prepared; deployment status pending verification.
 - **Live link:** `https://brightpath-tutorials.vercel.app`; homepage, About, Programmes, Timetable and Teachers pages were verified in production on 30 November 2026. All six original routes were previously opened and verified on 25 November 2026.
-- **Notes for the next tool:** Phase 3 is in progress; Home, About/How it works, Classes with fees and subjects, Timetable, and Teachers are production-deployed. Continue with the Past results note, FAQ, Location and footer. Follow the updated lavender-and-purple `design.md`. Images are deferred until the core website is built. Approved monthly fees are synchronized across `PRD.md`, `CLAUDE.md`, `AGENTS.md` and `client-information.md`: JAMB Preparation ₦15,000, WAEC Preparation ₦30,000, Post-UTME Preparation ₦12,000.
+- **Notes for the next tool:** Phase 3 section checklist is complete and awaits the user's review/tick; do not start Phase 4 until the user approves. The Contact page adds FAQs, a past-results note and confirmed location, with unconfirmed details clearly disclosed. Follow the updated lavender-and-purple `design.md`. Images are deferred until the core website is built. Approved monthly fees are synchronized across `PRD.md`, `CLAUDE.md`, `AGENTS.md` and `client-information.md`: JAMB Preparation ₦15,000, WAEC Preparation ₦30,000, Post-UTME Preparation ₦12,000.
 
 ## Tool-switch prompt (paste into a new tool)
 > Read PRD.md, design.md, CLAUDE.md and phases.md. Check STATUS to see where we stopped, update it, and continue with the next unticked item. Plan first and wait for my "go".
@@ -55,7 +55,7 @@
 - [x] Classes with fees (PRD 6.1) and subjects (6.3)
 - [x] Timetable (6.2)
 - [x] Teachers (6.4)
-- [ ] Past results note, FAQ, Location, footer
+- [x] Past results note, FAQ, Location, footer (production-build checked; awaiting deployment verification)
 **Checklist:** every fact matches PRD section 6; JAMB exclusions respected; no invented facts; no fee disclaimers.
 
 ## Phase 4: Register button and enquiry form

@@ -11,6 +11,13 @@ export function SiteFooter() {
           <span>BrightPath Tutorials</span>
         </Link>
 
+        <div className="site-footer__details">
+          <h2>Visit us</h2>
+          <address>Opposite St. Patrick Catholic Church, Uwasota, Benin City, Edo State, Nigeria.</address>
+          <p>Administrative replies: weekday mornings.</p>
+          <p>Phone, WhatsApp and email details: to be confirmed.</p>
+        </div>
+
         <nav aria-label="Footer navigation">
           <ul className="site-footer__nav-list">
             {siteNavigationLinks.map((item) => (
