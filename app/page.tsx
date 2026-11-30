@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { RegisterLink } from '../components/register-link'
 
 export const metadata: Metadata = {
   title: 'BrightPath Tutorials',
@@ -19,9 +20,7 @@ export default function HomePage() {
               and mock examinations in a 12-week cycle.
             </p>
             <div className="home-hero__actions">
-              <Link className="home-button home-button--primary" href="#programmes">
-                Explore programmes
-              </Link>
+              <RegisterLink className="home-button home-button--primary" />
               <Link className="home-button home-button--secondary" href="#learning-approach">
                 How learning works
               </Link>

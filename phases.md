@@ -14,12 +14,12 @@
 8. When stuck, ask questions early. Do not struggle alone.
 
 ## STATUS (update after every piece, then push)
-- **Current phase:** Phase 3 (in progress)
-- **Done:** Phase 0 (planning files on GitHub); Phase 1 complete (Next.js/TypeScript/Tailwind hello page tested, pushed, and production-deployed); Phase 2 six-page skeleton implemented, tested, pushed, and production-verified; Phase 3 Home, About/How it works, Classes with fees and subjects, Timetable, Teachers, and Past results note/FAQ/Location/footer implemented and production-build checked; final Phase 3 checklist is ready for user review
+- **Current phase:** Phase 4 (Register button only; enquiry form deferred)
+- **Done:** Phase 0 (planning files on GitHub); Phase 1 complete (Next.js/TypeScript/Tailwind hello page tested, pushed, and production-deployed); Phase 2 six-page skeleton implemented, tested, pushed, and production-verified; Phase 3 content implemented and deployed; Phase 4 shared Register button implemented on the homepage, navigation, and footer, with the form explicitly deferred
 - **Last tool used:** Codex
-- **Last push to GitHub:** Phase 3 Contact/FAQ/Location/footer deployed from commit `ed7e93d` on `main`; production page verified on 30 November 2026.
+- **Last push to GitHub:** Phase 4 Register button changes are ready to push; production deployment and real-number test depend on setting `NEXT_PUBLIC_WHATSAPP_NUMBER` in Vercel.
 - **Live link:** `https://brightpath-tutorials.vercel.app`; homepage, About, Programmes, Timetable, Teachers, and Contact (FAQ, results note, Location, footer) were verified in production on 30 November 2026. All six original routes were previously opened and verified on 25 November 2026.
-- **Notes for the next tool:** Phase 3 section checklist is complete and awaits the user's review/tick; do not start Phase 4 until the user approves. The Contact page adds FAQs, a past-results note and confirmed location, with unconfirmed details clearly disclosed. Follow the updated lavender-and-purple `design.md`. Images are deferred until the core website is built. Approved monthly fees are synchronized across `PRD.md`, `CLAUDE.md`, `AGENTS.md` and `client-information.md`: JAMB Preparation ₦15,000, WAEC Preparation ₦30,000, Post-UTME Preparation ₦12,000.
+- **Notes for the next tool:** User authorized Phase 4's Register button only; the enquiry form is deferred for later and must not be added yet. `NEXT_PUBLIC_WHATSAPP_NUMBER` is blank in ignored `.env.local` because the supplied value was `[YOUR NUMBER]`, not an actual number. Set the real international number in `.env.local` and Vercel before live testing. Do not start Phase 5. Follow `design.md`. Approved monthly fees are synchronized across project documentation.
 
 ## Tool-switch prompt (paste into a new tool)
 > Read PRD.md, design.md, CLAUDE.md and phases.md. Check STATUS to see where we stopped, update it, and continue with the next unticked item. Plan first and wait for my "go".
@@ -59,9 +59,9 @@
 **Checklist:** every fact matches PRD section 6; JAMB exclusions respected; no invented facts; no fee disclaimers.
 
 ## Phase 4: Register button and enquiry form
-- [ ] Register button opens WhatsApp (number in one config value; placeholder until the client gives it)
-- [ ] Enquiry form (fields in PRD 7; destination is a config value)
-**Checklist:** both work on a phone; thank-you message shows.
+- [ ] Register button opens WhatsApp with the approved prefilled message using `NEXT_PUBLIC_WHATSAPP_NUMBER` (button is implemented; activation and phone test await the actual number)
+- [ ] Enquiry form (explicitly deferred by user; do not build until requested)
+**Checklist:** Register button opens WhatsApp correctly on a phone; the enquiry form remains a later addition.
 
 ## Phase 5: Imagery (deferred until the core website is built)
 Revisit this phase with the user before choosing or adding imagery, as required by `design.md`.

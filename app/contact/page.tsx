@@ -80,11 +80,11 @@ const questions = [
     question: 'How do I register?',
     answer: (
       <>
-        Start by reviewing the <Link href="/programmes">programmes and fees</Link> and the{' '}
-        <Link href="/timetable">weekly timetable</Link>, then send an enquiry to the centre.
-        The administrator reviews enquiries and follows up. After onboarding, a person
-        decides whether a student is accepted. Phone and WhatsApp details are still being
-        confirmed.
+        Review the <Link href="/programmes">programmes and fees</Link> and the{' '}
+        <Link href="/timetable">weekly timetable</Link>, then use the Register button to open
+        WhatsApp with a message ready to send. The centre’s WhatsApp number must be configured
+        for the button to work. The administrator reviews enquiries and follows up. After
+        onboarding, a person decides whether a student is accepted.
       </>
     ),
   },

@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useRef, useState, type KeyboardEvent } from 'react'
 import { BrandMark } from './brand-mark'
+import { RegisterLink } from './register-link'
 import { siteNavigationLinks } from './site-navigation-links'
 
 export function SiteHeader() {
@@ -66,6 +67,7 @@ export function SiteHeader() {
               )
             })}
           </ul>
+          <RegisterLink className="site-nav__register" />
         </nav>
       </div>
     </header>

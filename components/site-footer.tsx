@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { BrandMark } from './brand-mark'
+import { RegisterLink } from './register-link'
 import { siteNavigationLinks } from './site-navigation-links'
 
 export function SiteFooter() {
@@ -16,6 +17,7 @@ export function SiteFooter() {
           <address>Opposite St. Patrick Catholic Church, Uwasota, Benin City, Edo State, Nigeria.</address>
           <p>Administrative replies: weekday mornings.</p>
           <p>Phone, WhatsApp and email details: to be confirmed.</p>
+          <RegisterLink className="site-footer__register" />
         </div>
 
         <nav aria-label="Footer navigation">
