@@ -14,12 +14,12 @@
 8. When stuck, ask questions early. Do not struggle alone.
 
 ## STATUS (update after every piece, then push)
-- **Current phase:** Phase 6 (Chatbase setup; FAQ drafted)
+- **Current phase:** Phase 6 (Botpress setup; FAQ drafted)
 - **Done:** Phase 0 (planning files on GitHub); Phase 1 complete (Next.js/TypeScript/Tailwind hello page tested, pushed, and production-deployed); Phase 2 six-page skeleton implemented, tested, pushed, and production-verified; Phase 3 content implemented and deployed; Phase 4 Register button deployed and phone-tested; Phase 6 FAQ drafted; enquiry form explicitly deferred to a later extra
 - **Last tool used:** Codex
-- **Last push to GitHub:** Phase 4 Visit us footer update pushed in commit `4e68bf2`; Vercel deployment and live footer verified on 30 November 2026. The user set the WhatsApp environment variable in Vercel and confirmed the Register link opens WhatsApp with its message on a phone.
+- **Last push to GitHub:** Phase 6 FAQ draft and Botpress direction update. The Botpress bot has not yet been configured or embedded. The last live site verification was on 30 November 2026. The user set the WhatsApp environment variable in Vercel and confirmed the Register link opens WhatsApp with its message on a phone.
 - **Live link:** `https://brightpath-tutorials.vercel.app`; homepage Register link and Visit us WhatsApp contact verified in production on 30 November 2026. Homepage, About, Programmes, Timetable, Teachers, and Contact were also verified in production on 30 November 2026. All six original routes were previously opened and verified on 25 November 2026.
-- **Notes for the next tool:** The user chose to defer image selection and broader UI refinement until the core project is complete. Phase 5 imagery remains unfinished; do not add photos until the user supplies or approves Nigerian/Edo-context images. Phase 6 FAQ is drafted in `chatbot-faq.md`; next steps are Chatbase setup, embed, and the required five chatbot tests. The website enquiry form remains deferred; do not tell visitors it is available. The WhatsApp number is in ignored local `.env.local` and Vercel, never tracked files. Approved monthly fees are synchronized across project documentation.
+- **Notes for the next tool:** The user chose Botpress for the Phase 6 chatbot because Chatbase is not suitable for this project’s free-tier needs. Use Botpress Webchat; do not configure Chatbase. The FAQ is in `chatbot-faq.md`; add it as a Botpress Knowledge Base source and configure the main Workflow Autonomous Node instructions from PRD section 8, including the NEVER RULES. Then embed Webchat, test five questions, and save screenshots. The user chose to defer image selection and broader UI refinement until the core project is complete. Phase 5 imagery remains unfinished; do not add photos until the user supplies or approves Nigerian/Edo-context images. The website enquiry form remains deferred; do not tell visitors it is available. The WhatsApp number is in ignored local `.env.local` and Vercel, never tracked files. Approved monthly fees are synchronized across project documentation.
 
 ## Tool-switch prompt (paste into a new tool)
 > Read PRD.md, design.md, CLAUDE.md and phases.md. Check STATUS to see where we stopped, update it, and continue with the next unticked item. Plan first and wait for my "go".
@@ -70,10 +70,10 @@ Revisit this phase with the user before choosing or adding imagery, as required 
 - [ ] Add approved images with alt text; push and confirm live
 **Checklist:** imagery follows `design.md`, does not imply fictional students or tutors are real, and the page still loads fast.
 
-## Phase 6: Chatbot (Chatbase, about 10 minutes)
+## Phase 6: Chatbot (Botpress)
 - [x] Write `chatbot-faq.md` from PRD section 8 using only documented facts
-- [ ] Create a Chatbase account; add the FAQ as data and the PRD section 8 rules as the system prompt (include the NEVER RULES)
-- [ ] Embed the chat bubble on the site; push, confirm live
+- [ ] Create a Botpress bot; add `chatbot-faq.md` as a Knowledge Base source and set up the Autonomous Node instructions from PRD section 8, including the NEVER RULES
+- [ ] Embed Botpress Webchat on the site; push, confirm live
 - [ ] Plan 5 test questions first. One must be a refusal ("Will my child get 300 in JAMB?"). One must be a complaint or special-needs question. Screenshot all answers.
 **Checklist:** answers the 8 questions; refuses score promises; hands over complaints and special needs.
 

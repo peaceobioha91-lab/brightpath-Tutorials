@@ -124,7 +124,7 @@ Which tutors teach Post-UTME is not documented. Do not state it.
 
 (The group n8n form is NOT connected to this site. Tutor's instruction. No login or admin dashboard here either.)
 
-## 8. Chatbot (Chatbase), required
+## 8. Chatbot (Botpress), required
 Answers these 8 questions at any hour:
 1. When do classes start? 2. Do you have weekend classes? 3. What subjects do you teach? 4. Where are you? 5. How long does the tutorial run, and what are the payment plans? 6. How will the tutorial improve my child's learning? 7. What results have your students had before? 8. How do I register?
 

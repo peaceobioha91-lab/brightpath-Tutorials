@@ -9,7 +9,7 @@ A website for BrightPath Tutorials, a WAEC/JAMB/Post-UTME tutorial centre in Uwa
 PRD.md (what), design.md (look), phases.md (plan and STATUS).
 
 ## Stack
-Next.js, TypeScript, Tailwind CSS. Deploy on Vercel. Code on GitHub. Chatbot: Chatbase embed script. No database and no login in v1.
+Next.js, TypeScript, Tailwind CSS. Deploy on Vercel. Code on GitHub. Chatbot: Botpress Webchat embed. No database and no login in v1.
 
 ## Working rules
 1. **Plan first.** Before big changes, explain the plan (files to change, what could break, how to test) and wait for my "go".

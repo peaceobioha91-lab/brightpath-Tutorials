@@ -1,6 +1,6 @@
 # BrightPath Tutorials chatbot FAQ
 
-Prepared for the Phase 6 Chatbase setup. Answers below use documented project facts only. The website enquiry form is deferred, so direct visitors to the **Register** WhatsApp button.
+Prepared for the Phase 6 Botpress setup. Answers below use documented project facts only. The website enquiry form is deferred, so direct visitors to the **Register** WhatsApp button.
 
 ## Chatbot rules
 
