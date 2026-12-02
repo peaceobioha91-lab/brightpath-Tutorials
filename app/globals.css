@@ -340,6 +340,178 @@
   background: var(--chalk);
 }
 
+.fees-registration-intro {
+  max-width: 62ch;
+  margin: var(--space-2) 0 0;
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  line-height: 1.6;
+}
+
+.fees-registration-section {
+  margin-top: var(--space-4);
+  scroll-margin-top: 6rem;
+}
+
+.fees-registration-section__heading {
+  max-width: 48rem;
+  margin-bottom: var(--space-3);
+}
+
+.fees-registration-section__heading .home-eyebrow {
+  margin-bottom: 0.375rem;
+}
+
+.fees-registration-section__heading h2 {
+  font-size: clamp(var(--type-h2), 4vw, 2.25rem);
+  text-wrap: balance;
+}
+
+.fees-registration-section__heading > p:last-child {
+  margin: var(--space-1) 0 0;
+}
+
+.fees-registration-grid {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.fees-registration-card {
+  min-width: 0;
+  border: 1px solid var(--soft-lavender);
+  border-radius: var(--radius-card);
+  background: var(--chalk);
+  padding: clamp(1rem, 3vw, 1.5rem);
+}
+
+.fees-registration-card:nth-child(even) {
+  background: var(--lilac-paper);
+}
+
+.fees-registration-card h3 {
+  font-size: var(--type-h3);
+  overflow-wrap: anywhere;
+}
+
+.fees-registration-card__amount {
+  margin: var(--space-2) 0 0;
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.fees-registration-card__period {
+  margin: 0.25rem 0 var(--space-2);
+  color: var(--deep-purple);
+  font-size: var(--type-small);
+}
+
+.fees-registration-card dl {
+  display: grid;
+  gap: 0.375rem;
+  margin: 0;
+  border-block: 1px solid var(--soft-lavender);
+  padding-block: 0.75rem;
+}
+
+.fees-registration-card dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-1);
+}
+
+.fees-registration-card dt,
+.fees-registration-card dd {
+  font-size: 0.9375rem;
+}
+
+.fees-registration-card dd {
+  margin: 0;
+  font-weight: 700;
+  text-align: right;
+}
+
+.fees-registration-card__link {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 0.375rem;
+  margin-top: var(--space-1);
+  color: var(--deep-purple);
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.fees-registration-process {
+  border-radius: var(--radius-card);
+  background: var(--deep-purple);
+  padding: clamp(1.25rem, 4vw, 2rem);
+}
+
+.fees-registration-process .fees-registration-section__heading .home-eyebrow,
+.fees-registration-process .fees-registration-section__heading h2,
+.fees-registration-process .fees-registration-section__heading > p:last-child {
+  color: var(--chalk);
+}
+
+.fees-registration-steps {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fees-registration-step {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  gap: var(--space-2);
+  border: 1px solid var(--soft-lavender);
+  border-radius: var(--radius-card);
+  background: var(--chalk);
+  padding: var(--space-2);
+}
+
+.fees-registration-step__number {
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--deep-purple);
+  color: var(--chalk);
+  font-size: var(--type-small);
+  font-weight: 700;
+}
+
+.fees-registration-step h3 {
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.fees-registration-step p {
+  margin: 0.25rem 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.fees-registration-process__register {
+  margin-top: var(--space-2);
+  border-color: var(--chalk);
+  background: var(--chalk);
+  color: var(--deep-purple);
+}
+
+.fees-registration-process__register:hover:not(:disabled) {
+  border-color: var(--lilac-paper);
+  background: var(--lilac-paper);
+}
+
 .site-footer {
   background: var(--deep-purple);
   color: var(--chalk);
@@ -1617,6 +1789,15 @@
 
   .page-section:only-child {
     grid-column: 1 / -1;
+  }
+
+  .fees-registration-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+  }
+
+  .fees-registration-process .fees-registration-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .site-footer__inner {
