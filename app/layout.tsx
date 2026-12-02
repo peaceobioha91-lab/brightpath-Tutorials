@@ -2,6 +2,7 @@ import { Geist } from 'next/font/google'
 import type { Metadata } from 'next'
 import { SiteFooter } from '../components/site-footer'
 import { SiteHeader } from '../components/site-header'
+import { BotpressWebchat } from '../components/botpress-webchat'
 import './globals.css'
 
 const sansFont = Geist({
@@ -32,6 +33,7 @@ export default function RootLayout({
         <SiteHeader />
         {children}
         <SiteFooter />
+        <BotpressWebchat />
       </body>
     </html>
   )
