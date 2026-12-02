@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
@@ -71,6 +72,14 @@ export default function AboutPage() {
           <Link className="home-button home-button--primary" href="/#programmes">
             Explore programmes
           </Link>
+          <Image
+            className="about-hero__image"
+            src="/images/about.webp"
+            alt="Illustration of a tutorial class with a tutor teaching students at a whiteboard"
+            width={1200}
+            height={900}
+            sizes="(min-width: 48rem) 70vw, 100vw"
+          />
         </header>
 
         <section className="about-learning" aria-labelledby="learning-title">

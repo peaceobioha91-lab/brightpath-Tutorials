@@ -74,16 +74,40 @@ export default function HomePage() {
           </div>
           <div className="home-programme-grid">
             <article className="home-programme-card">
+              <Image
+                className="home-programme-card__image"
+                src="/images/waec.webp"
+                alt="Illustration of a tutorial class with students writing at desks"
+                width={1200}
+                height={900}
+                sizes="(min-width: 48rem) 25vw, 100vw"
+              />
               <span className="home-programme-card__index" aria-hidden="true">01</span>
               <h3>WAEC Preparation</h3>
               <p>Classroom learning, practice and revision for the subjects you choose.</p>
             </article>
             <article className="home-programme-card home-programme-card--featured">
+              <Image
+                className="home-programme-card__image"
+                src="/images/jamb-cbt.webp"
+                alt="Illustration of a tutorial class with students practising on computers"
+                width={1200}
+                height={900}
+                sizes="(min-width: 48rem) 25vw, 100vw"
+              />
               <span className="home-programme-card__index" aria-hidden="true">02</span>
               <h3>JAMB Preparation</h3>
               <p>Prepare with subjects suited to your intended course and exam requirements.</p>
             </article>
             <article className="home-programme-card">
+              <Image
+                className="home-programme-card__image"
+                src="/images/post-utme.webp"
+                alt="Illustration of a tutorial class studying together around a table with a tutor"
+                width={1200}
+                height={900}
+                sizes="(min-width: 48rem) 25vw, 100vw"
+              />
               <span className="home-programme-card__index" aria-hidden="true">03</span>
               <h3>Post-UTME Preparation</h3>
               <p>Preparation for science-oriented and arts-oriented candidates.</p>
