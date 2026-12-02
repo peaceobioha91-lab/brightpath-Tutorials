@@ -26,45 +26,45 @@ export default function HomePage() {
             <p className="home-hero__intro">
               BrightPath Tutorials offers WAEC, JAMB and Post-UTME preparation in Uwasota,
               Benin City. Lessons include classroom teaching, past-question practice, revision
-              and mock examinations in a 12-week cycle. The next 12-week cycle starts Monday
-              4 January 2027 and ends Saturday 27 March 2027.
+              and mock examinations in a 12-week cycle.
             </p>
             <div className="home-hero__actions">
               <RegisterLink className="home-button home-button--primary" />
-              <Link className="home-button home-button--secondary" href="#learning-approach">
+              <Link className="home-button home-button--secondary" href="#learning-cycle">
                 How learning works
               </Link>
             </div>
             <p className="home-hero__note">Clear information for learners and the people supporting them.</p>
           </div>
+        </section>
 
-          <aside className="home-path-card" aria-label="A four-step learning cycle">
-            <div className="home-path-card__header">
+        <section className="home-learning-cycle" id="learning-cycle" aria-labelledby="learning-cycle-title">
+          <header className="home-learning-cycle__header">
+            <div className="home-learning-cycle__heading">
               <p className="home-eyebrow">A steady learning rhythm</p>
-              <p className="home-path-card__cycle">12-week cycles</p>
+              <h2 id="learning-cycle-title">Four steps to prepare with confidence</h2>
+              <p>The next 12-week cycle starts Monday 4 January 2027 and ends Saturday 27 March 2027.</p>
             </div>
-            <details className="home-path-dropdown">
-              <summary>See the four learning steps</summary>
-              <ol className="home-path-list">
-                <li>
-                  <span className="home-path-list__number" aria-hidden="true">01</span>
-                  <span><strong>Learn</strong><small>Classroom teaching</small></span>
-                </li>
-                <li>
-                  <span className="home-path-list__number" aria-hidden="true">02</span>
-                  <span><strong>Practise</strong><small>Past-question practice</small></span>
-                </li>
-                <li>
-                  <span className="home-path-list__number" aria-hidden="true">03</span>
-                  <span><strong>Revise</strong><small>Time to revisit key topics</small></span>
-                </li>
-                <li>
-                  <span className="home-path-list__number" aria-hidden="true">04</span>
-                  <span><strong>Take mock exams</strong><small>Part of the learning cycle</small></span>
-                </li>
-              </ol>
-            </details>
-          </aside>
+            <p className="home-path-card__cycle">12-week cycles</p>
+          </header>
+          <ol className="home-path-list">
+            <li>
+              <span className="home-path-list__number" aria-hidden="true">01</span>
+              <span><strong>Learn</strong><small>Classroom teaching</small></span>
+            </li>
+            <li>
+              <span className="home-path-list__number" aria-hidden="true">02</span>
+              <span><strong>Practise</strong><small>Past-question practice</small></span>
+            </li>
+            <li>
+              <span className="home-path-list__number" aria-hidden="true">03</span>
+              <span><strong>Revise</strong><small>Time to revisit key topics</small></span>
+            </li>
+            <li>
+              <span className="home-path-list__number" aria-hidden="true">04</span>
+              <span><strong>Take mock exams</strong><small>Part of the learning cycle</small></span>
+            </li>
+          </ol>
         </section>
 
         <section className="home-section" id="programmes" aria-labelledby="programmes-title">
