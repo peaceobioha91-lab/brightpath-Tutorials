@@ -14,11 +14,11 @@
 8. When stuck, ask questions early. Do not struggle alone.
 
 ## STATUS (update after every piece, then push)
-- **Current phase:** Phase 5 (all five images are committed and pushed; live rollout and phone review of the four new images are still to be confirmed)
-- **Done:** Phase 0 setup; Phase 1 live Next.js/TypeScript/Tailwind site; Phase 2 six-page structure and responsive shared navigation/footer; Phase 3 content; Phase 4 WhatsApp Register link deployed and phone-tested; Phase 5 hero plus WAEC, JAMB CBT, Post-UTME and About images optimized, placed, documented, production-build checked, committed and pushed; Phase 6 FAQ and Botpress setup deployed, with seven emulator answers previously checked. The enquiry form was explicitly deferred by the user and is not on the site.
+- **Current phase:** Phase 6 (Botpress answer checks and screenshot evidence remain)
+- **Done:** Phase 0 setup; Phase 1 live Next.js/TypeScript/Tailwind site; Phase 2 six-page structure and responsive shared navigation/footer; Phase 3 content; Phase 4 WhatsApp Register link deployed and phone-tested; Phase 5 all five images optimized, placed, documented, production-build checked, committed, pushed, and confirmed working on a phone by the user; Phase 6 FAQ and Botpress setup deployed, with seven emulator answers previously checked. The enquiry form was explicitly deferred by the user and is not on the site.
 - **Last tool used:** Codex
-- **Last push to GitHub:** Commit `c303045` (`Update project phase status`) pushed to `main`; the image implementation is in `c78dfce` (`Add programme and about images`). The production build passed before the image commit. Vercel rollout of the image commit was not independently confirmed in this environment; user phone review is pending.
-- **Live link:** `https://brightpath-tutorials.vercel.app`. The homepage and existing routes were previously verified. The user confirmed the WhatsApp Register button works on a phone. The latest four image placements still need the user's phone check.
+- **Last code push to GitHub:** Commit `c78dfce` (`Add programme and about images`) pushed to `main`; the user has since confirmed the updated site works on a phone. The production build passed before the image commit.
+- **Live link:** `https://brightpath-tutorials.vercel.app`. The user confirmed the latest homepage and image update work on a phone. The WhatsApp Register button was previously phone-tested.
 - **Notes for the next tool:** Keep using Botpress; do not configure Chatbase. The FAQ source is `chatbot-faq.md`; the deployed webchat is in `components/botpress-webchat.tsx`. All five image assets and prompt descriptions are in the repo; the four latest prompt descriptions were reconstructed from the supplied images because the exact Gemini wording was not provided. Do not build the enquiry form unless the user changes the deferral. The WhatsApp number remains only in ignored `.env.local` and Vercel environment settings. Approved monthly fees: WAEC ₦30,000, JAMB ₦15,000, Post-UTME ₦12,000.
 
 ## Tool-switch prompt (paste into a new tool)
@@ -63,14 +63,14 @@
 - [x] Enquiry form explicitly deferred by the user; it is not present on the website and must not be built unless requested
 **Checklist:** Register button opens WhatsApp correctly on a phone; the enquiry form remains a later addition.
 
-## Phase 5: Imagery (in progress; all images pushed, phone review pending)
+## Phase 5: Imagery (DONE)
 - [x] Save the user-provided Home hero prompt in `image-prompts.md`
 - [x] Optimize the Home hero image under 250 KB and add it with alt text and the approved overlay/slow zoom behavior
 - [x] Add the WAEC, JAMB CBT, Post-UTME and About images as WebP files under 200 KB, with tutorial-class alt text and matching 4:3 presentation
 - [x] Add prompt descriptions for all images in `image-prompts.md`; disclose that the four latest descriptions are reconstructed from supplied images
 - [x] Pass the production build and push the image implementation to GitHub
-- [ ] Confirm the latest deployment and review the four image placements on a phone at approximately 360px width
-**Checklist:** image files are optimized and placed; final mobile and live deployment review remains pending.
+- [x] Confirm the latest deployment and review the four image placements on a phone (user confirmed the site works well)
+**Checklist:** images are optimized, correctly placed, and confirmed working on a phone.
 
 ## Phase 6: Chatbot (Botpress)
 - [x] Write `chatbot-faq.md` from PRD section 8 using only documented facts
@@ -87,7 +87,7 @@
 **Checklist:** every item in PRD "Definition of done" is ticked.
 
 ## Phase 8: Hand-in and demo prep
-- [ ] Final live link confirmed on a phone
+- [x] Final live link confirmed on a phone (user confirmed the latest site works on a phone)
 - [ ] Client agreement and handover report (Module 10) done with a group member playing the owner; agree a price; swap roles
 - [ ] Hand-in items ready: approved client brief, live link, images and prompts, chatbot FAQ and instructions, chatbot test screenshots
 - [ ] Rehearse the demo
