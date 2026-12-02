@@ -42,24 +42,27 @@ export default function HomePage() {
               <p className="home-eyebrow">A steady learning rhythm</p>
               <p className="home-path-card__cycle">12-week cycles</p>
             </div>
-            <ol className="home-path-list">
-              <li>
-                <span className="home-path-list__number" aria-hidden="true">01</span>
-                <span><strong>Learn</strong><small>Classroom teaching</small></span>
-              </li>
-              <li>
-                <span className="home-path-list__number" aria-hidden="true">02</span>
-                <span><strong>Practise</strong><small>Past-question practice</small></span>
-              </li>
-              <li>
-                <span className="home-path-list__number" aria-hidden="true">03</span>
-                <span><strong>Revise</strong><small>Time to revisit key topics</small></span>
-              </li>
-              <li>
-                <span className="home-path-list__number" aria-hidden="true">04</span>
-                <span><strong>Take mock exams</strong><small>Part of the learning cycle</small></span>
-              </li>
-            </ol>
+            <details className="home-path-dropdown">
+              <summary>See the four learning steps</summary>
+              <ol className="home-path-list">
+                <li>
+                  <span className="home-path-list__number" aria-hidden="true">01</span>
+                  <span><strong>Learn</strong><small>Classroom teaching</small></span>
+                </li>
+                <li>
+                  <span className="home-path-list__number" aria-hidden="true">02</span>
+                  <span><strong>Practise</strong><small>Past-question practice</small></span>
+                </li>
+                <li>
+                  <span className="home-path-list__number" aria-hidden="true">03</span>
+                  <span><strong>Revise</strong><small>Time to revisit key topics</small></span>
+                </li>
+                <li>
+                  <span className="home-path-list__number" aria-hidden="true">04</span>
+                  <span><strong>Take mock exams</strong><small>Part of the learning cycle</small></span>
+                </li>
+              </ol>
+            </details>
           </aside>
         </section>
 
