@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
 import { RegisterLink } from '../components/register-link'
 
@@ -11,6 +12,14 @@ export default function HomePage() {
     <main className="site-main home-page" id="main-content" tabIndex={-1}>
       <div className="home-container">
         <section className="home-hero" aria-labelledby="home-title">
+          <Image
+            className="home-hero__image"
+            src="/images/hero.webp"
+            alt="Illustration of a tutor teaching a class in a modern tutorial centre"
+            fill
+            preload
+            sizes="100vw"
+          />
           <div className="home-hero__copy">
             <p className="home-eyebrow">For students and families in Benin City</p>
             <h1 id="home-title">Preparing for a big exam? Start with a clear plan.</h1>
