@@ -26,7 +26,8 @@ export default function HomePage() {
             <p className="home-hero__intro">
               BrightPath Tutorials offers WAEC, JAMB and Post-UTME preparation in Uwasota,
               Benin City. Lessons include classroom teaching, past-question practice, revision
-              and mock examinations in a 12-week cycle.
+              and mock examinations in a 12-week cycle. The next 12-week cycle starts Monday
+              4 January 2027 and ends Saturday 27 March 2027.
             </p>
             <div className="home-hero__actions">
               <RegisterLink className="home-button home-button--primary" />

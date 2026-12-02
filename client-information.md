@@ -232,6 +232,14 @@ scenario realistic and support project development.
     enquiries to the administrator.
 -   Subject combinations will follow applicable examination and
     admission requirements.
+-   The next 12-week cycle is scheduled to start Monday 4 January 2027
+    and end Saturday 27 March 2027.
+-   Payment may be made by bank transfer or cash at the centre; the
+    administrator will share the payment details.
+-   The project contact phone number is 09049550642.
+-   The project contact email address is peaceobioha91@gmail.com.
+-   The supplied Google Maps link is the destination for the website's
+    Get directions link: https://maps.app.goo.gl/hBGuoUadeQysbo3n6.
 
 These details are assumptions for the capstone and should be confirmed
 with a real client in an actual business engagement.

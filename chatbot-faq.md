@@ -9,13 +9,13 @@ Prepared for the Phase 6 Botpress setup. Answers below use documented project fa
 - Never promise exam scores, grades, admission or learning results. A person decides whether a student is accepted after onboarding.
 - If someone is unhappy with a student's progress or asks about special needs, do not assess or advise on the case. Say a person at BrightPath Tutorials needs to follow up and direct them to **Register** to contact the centre.
 - Do not say a form is available on the website. Registration enquiries currently go through the **Register** button, which opens WhatsApp.
-- Do not invent the next start date, payment methods, exact administrator reply hours, or other missing details.
+- Do not invent dates, payment methods, exact administrator reply hours, or other missing details beyond the facts documented below.
 
 ## Frequently asked questions
 
 ### 1. When do classes start?
 
-BrightPath Tutorials runs preparation programmes in 12-week cycles. The next start date has not been provided, so please tap **Register** to ask the centre to confirm it.
+BrightPath Tutorials runs preparation programmes in 12-week cycles. The next 12-week cycle starts Monday 4 January 2027 and ends Saturday 27 March 2027.
 
 The weekly timetable is:
 
@@ -52,7 +52,7 @@ Each preparation programme runs for 12 weeks. The approved monthly fees are:
 - JAMB Preparation: ₦15,000 per month
 - Post-UTME Preparation: ₦12,000 per month
 
-Accepted payment methods have not been provided. Please tap **Register** to ask the centre how to pay.
+Pay by bank transfer or cash at the centre. The administrator will share the details.
 
 ### 6. How will the tutorial improve my child's learning?
 

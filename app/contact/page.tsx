@@ -12,8 +12,8 @@ const questions = [
     question: 'When do classes start?',
     answer: (
       <>
-        Each programme runs in a 12-week cycle. The next start date has not been provided;
-        please contact the centre to confirm it.
+        Each programme runs in a 12-week cycle. The next 12-week cycle starts Monday 4
+        January 2027 and ends Saturday 27 March 2027.
       </>
     ),
   },
@@ -51,8 +51,8 @@ const questions = [
     answer: (
       <>
         Each programme runs for 12 weeks. The monthly fees are ₦30,000 for WAEC Preparation,
-        ₦15,000 for JAMB Preparation and ₦12,000 for Post-UTME Preparation. Please contact
-        the administrator to confirm accepted payment methods.
+        ₦15,000 for JAMB Preparation and ₦12,000 for Post-UTME Preparation. Pay by bank
+        transfer or cash at the centre. The administrator will share the details.
       </>
     ),
   },
@@ -135,11 +135,17 @@ export default function ContactPage() {
             <p className="home-eyebrow">Find BrightPath Tutorials</p>
             <h2 id="location-title">Visit us in Uwasota</h2>
             <address>Opposite St. Patrick Catholic Church, Uwasota, Benin City, Edo State, Nigeria.</address>
+            <p>Phone: <a href="tel:+2349049550642">09049550642</a></p>
+            <p>Email: <a href="mailto:peaceobioha91@gmail.com">peaceobioha91@gmail.com</a></p>
           </div>
-          <p className="location-panel__note">
-            The exact map pin has not been confirmed. Please contact the centre to confirm
-            directions.
-          </p>
+          <a
+            className="location-panel__note location-panel__directions"
+            href="https://maps.app.goo.gl/hBGuoUadeQysbo3n6"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Get directions
+          </a>
         </section>
       </div>
     </main>

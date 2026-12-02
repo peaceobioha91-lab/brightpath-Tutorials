@@ -56,6 +56,7 @@ export default function FeesRegistrationPage() {
             <p className="home-eyebrow">Approved monthly fees</p>
             <h2 id="fees-title">Choose the preparation programme</h2>
             <p>All three programmes run in 12-week cycles.</p>
+            <p>Pay by bank transfer or cash at the centre. The administrator will share the details.</p>
           </div>
           <div className="fees-registration-grid">
             {programmes.map((programme) => (

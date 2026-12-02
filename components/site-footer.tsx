@@ -19,23 +19,30 @@ export function SiteFooter() {
           <h2>Visit us</h2>
           <address>Opposite St. Patrick Catholic Church, Uwasota, Benin City, Edo State, Nigeria.</address>
           <p>Administrative replies: weekday mornings.</p>
-          {hasWhatsAppNumber ? (
-            <>
-              <p>
-                WhatsApp:{' '}
-                <a
-                  className="site-footer__contact-link"
-                  href={`https://wa.me/${whatsappNumber}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  +{whatsappNumber}
-                </a>
-              </p>
-              <p>Phone and email details: to be confirmed.</p>
-            </>
-          ) : (
-            <p>Phone, WhatsApp and email details: to be confirmed.</p>
+          <p>
+            Phone:{' '}
+            <a className="site-footer__contact-link" href="tel:+2349049550642">
+              09049550642
+            </a>
+          </p>
+          <p>
+            Email:{' '}
+            <a className="site-footer__contact-link" href="mailto:peaceobioha91@gmail.com">
+              peaceobioha91@gmail.com
+            </a>
+          </p>
+          {hasWhatsAppNumber && (
+            <p>
+              WhatsApp:{' '}
+              <a
+                className="site-footer__contact-link"
+                href={`https://wa.me/${whatsappNumber}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                +{whatsappNumber}
+              </a>
+            </p>
           )}
           <RegisterLink className="site-footer__register" />
         </div>
