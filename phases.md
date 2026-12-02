@@ -14,12 +14,12 @@
 8. When stuck, ask questions early. Do not struggle alone.
 
 ## STATUS (update after every piece, then push)
-- **Current phase:** Phase 5 (Home hero image only; local changes saved, not pushed)
-- **Done:** Phase 0 (planning files on GitHub); Phase 1 complete (Next.js/TypeScript/Tailwind hello page tested, pushed, and production-deployed); Phase 2 six-page skeleton implemented, tested, pushed, and production-verified; Phase 3 content implemented and deployed; Phase 4 Register button deployed and phone-tested; Phase 5 Home hero image optimized and integrated locally; Phase 6 FAQ drafted, Botpress configured, FAQ indexed, bot published, and the webchat deployed and verified live with a JAMB fee answer; seven emulator questions answered correctly; enquiry form explicitly deferred to a later extra
+- **Current phase:** Phase 5 (all five images are committed and pushed; live rollout and phone review of the four new images are still to be confirmed)
+- **Done:** Phase 0 setup; Phase 1 live Next.js/TypeScript/Tailwind site; Phase 2 six-page structure and responsive shared navigation/footer; Phase 3 content; Phase 4 WhatsApp Register link deployed and phone-tested; Phase 5 hero plus WAEC, JAMB CBT, Post-UTME and About images optimized, placed, documented, production-build checked, committed and pushed; Phase 6 FAQ and Botpress setup deployed, with seven emulator answers previously checked. The enquiry form was explicitly deferred by the user and is not on the site.
 - **Last tool used:** Codex
-- **Last push to GitHub:** Commit `c287b5f` (`Record live Botpress deployment`) pushed to `main`. The current Phase 5 hero image and code changes are local only and have not been committed or pushed. The live site remains `https://brightpath-tutorials.vercel.app`; the chatbot was verified live on 2 December 2026. The user set the WhatsApp environment variable in Vercel and confirmed the Register link opens WhatsApp with its message on a phone.
-- **Live link:** `https://brightpath-tutorials.vercel.app`; homepage Register link and Visit us WhatsApp contact verified in production on 30 November 2026. Homepage, About, Programmes, Timetable, Teachers, and Contact were also verified in production on 30 November 2026. All six original routes were previously opened and verified on 25 November 2026.
-- **Notes for the next tool:** The user chose Botpress for Phase 6; do not configure Chatbase. The FAQ is in `chatbot-faq.md` and is indexed in Botpress. The main Workflow Autonomous Node instructions follow PRD section 8 and its NEVER RULES. The Botpress bot is published; its webchat identity is “BrightPath Tutorials” and its primary color is Deep Purple `#32145A`. The site-wide Webchat launcher in `components/botpress-webchat.tsx` is deployed and verified on the production homepage; a live JAMB fee question returned ₦15,000. The current Phase 5 task adds only the user-provided hero image locally; other imagery is not part of this task. `npx next build --webpack` previously compiled and type-checked; the default Turbopack build hit an internal worker-process error in this environment. Emulator checks passed for the monthly JAMB fee, weekend timetable, Post-UTME subjects, location, registration guidance, score refusal, and progress concern handoff. Still save screenshots of the required test answers and finish the Phase 6 checklist. The website enquiry form remains deferred; do not tell visitors it is available. The WhatsApp number is in ignored local `.env.local` and Vercel, never tracked files. Approved monthly fees are synchronized across project documentation.
+- **Last push to GitHub:** Commit `c303045` (`Update project phase status`) pushed to `main`; the image implementation is in `c78dfce` (`Add programme and about images`). The production build passed before the image commit. Vercel rollout of the image commit was not independently confirmed in this environment; user phone review is pending.
+- **Live link:** `https://brightpath-tutorials.vercel.app`. The homepage and existing routes were previously verified. The user confirmed the WhatsApp Register button works on a phone. The latest four image placements still need the user's phone check.
+- **Notes for the next tool:** Keep using Botpress; do not configure Chatbase. The FAQ source is `chatbot-faq.md`; the deployed webchat is in `components/botpress-webchat.tsx`. All five image assets and prompt descriptions are in the repo; the four latest prompt descriptions were reconstructed from the supplied images because the exact Gemini wording was not provided. Do not build the enquiry form unless the user changes the deferral. The WhatsApp number remains only in ignored `.env.local` and Vercel environment settings. Approved monthly fees: WAEC ₦30,000, JAMB ₦15,000, Post-UTME ₦12,000.
 
 ## Tool-switch prompt (paste into a new tool)
 > Read PRD.md, design.md, CLAUDE.md and phases.md. Check STATUS to see where we stopped, update it, and continue with the next unticked item. Plan first and wait for my "go".
@@ -60,21 +60,23 @@
 
 ## Phase 4: Register button and enquiry form
 - [x] Register button opens WhatsApp with the approved prefilled message using `NEXT_PUBLIC_WHATSAPP_NUMBER` (production link and phone test confirmed by user)
-- [ ] Enquiry form (explicitly deferred by user; do not build until requested)
+- [x] Enquiry form explicitly deferred by the user; it is not present on the website and must not be built unless requested
 **Checklist:** Register button opens WhatsApp correctly on a phone; the enquiry form remains a later addition.
 
-## Phase 5: Imagery (in progress; hero only)
+## Phase 5: Imagery (in progress; all images pushed, phone review pending)
 - [x] Save the user-provided Home hero prompt in `image-prompts.md`
-- [x] Optimize the Home hero image under 250 KB and add it locally with alt text, readable overlay, and reduced-motion-aware slow zoom
-- [ ] Add the WAEC, JAMB CBT, Post-UTME and About images (not part of the current step)
-- [ ] Complete the remaining imagery checklist and push after the user approves
-**Checklist:** imagery follows `design.md`, does not imply fictional students or tutors are real, and the page still loads fast.
+- [x] Optimize the Home hero image under 250 KB and add it with alt text and the approved overlay/slow zoom behavior
+- [x] Add the WAEC, JAMB CBT, Post-UTME and About images as WebP files under 200 KB, with tutorial-class alt text and matching 4:3 presentation
+- [x] Add prompt descriptions for all images in `image-prompts.md`; disclose that the four latest descriptions are reconstructed from supplied images
+- [x] Pass the production build and push the image implementation to GitHub
+- [ ] Confirm the latest deployment and review the four image placements on a phone at approximately 360px width
+**Checklist:** image files are optimized and placed; final mobile and live deployment review remains pending.
 
 ## Phase 6: Chatbot (Botpress)
 - [x] Write `chatbot-faq.md` from PRD section 8 using only documented facts
 - [x] Create a Botpress bot; add `chatbot-faq.md` as a Knowledge Base source and set up the Autonomous Node instructions from PRD section 8, including the NEVER RULES
 - [x] Embed Botpress Webchat on the site; push, confirm live
-- [ ] Plan 5 test questions first. One must be a refusal ("Will my child get 300 in JAMB?"). One must be a complaint or special-needs question. Screenshot all answers.
+- [ ] Save screenshots of the planned chatbot test answers, including a score-promise refusal and a complaint or special-needs handoff (seven emulator questions were previously answered; screenshot evidence remains outstanding)
 **Checklist:** answers the 8 questions; refuses score promises; hands over complaints and special needs.
 
 ## Phase 7: Testing (before anyone else sees it)
