@@ -14,12 +14,12 @@
 8. When stuck, ask questions early. Do not struggle alone.
 
 ## STATUS (update after every piece, then push)
-- **Current phase:** Phase 6 (Botpress answer checks and screenshot evidence remain)
-- **Done:** Phase 0 setup; Phase 1 live Next.js/TypeScript/Tailwind site; Phase 2 six-page structure and responsive shared navigation/footer; Phase 3 content; Phase 4 WhatsApp Register link deployed and phone-tested; Phase 5 all five images optimized, placed, documented, production-build checked, committed, pushed, and confirmed working on a phone by the user; Phase 6 FAQ and Botpress setup deployed, with seven emulator answers previously checked. The enquiry form was explicitly deferred by the user and is not on the site.
+- **Current work:** Phase 4 enquiry form is the next functionality item; the homepage redesign follows it. Phase 6 and Phase 7 checks were confirmed complete by the user on 3 December 2026.
+- **Done:** Phase 0 setup; Phase 1 live Next.js/TypeScript/Tailwind site; Phase 2 six-page structure and responsive shared navigation/footer; Phase 3 content; Phase 4 WhatsApp Register link deployed and phone-tested; Phase 5 all five images optimized, placed, documented, production-build checked, committed, pushed, and confirmed working on a phone by the user; Phase 6 FAQ, Botpress setup, and answer checks; Phase 7 full site checks, including both self-tests and teammate feedback, as confirmed by the user. The enquiry form remains unbuilt and is now queued as the next functionality item.
 - **Last tool used:** Codex
 - **Last code push to GitHub:** Commit `c78dfce` (`Add programme and about images`) pushed to `main`; the user has since confirmed the updated site works on a phone. The production build passed before the image commit.
 - **Live link:** `https://brightpath-tutorials.vercel.app`. The user confirmed the latest homepage and image update work on a phone. The WhatsApp Register button was previously phone-tested.
-- **Notes for the next tool:** Keep using Botpress; do not configure Chatbase. The FAQ source is `chatbot-faq.md`; the deployed webchat is in `components/botpress-webchat.tsx`. All five image assets and prompt descriptions are in the repo; the four latest prompt descriptions were reconstructed from the supplied images because the exact Gemini wording was not provided. Do not build the enquiry form unless the user changes the deferral. The WhatsApp number remains only in ignored `.env.local` and Vercel environment settings. Approved monthly fees: WAEC ₦30,000, JAMB ₦15,000, Post-UTME ₦12,000.
+- **Notes for the next tool:** Keep using Botpress; do not configure Chatbase. The FAQ source is `chatbot-faq.md`; the deployed webchat is in `components/botpress-webchat.tsx`. The user reports Phase 6 and Phase 7 checks are complete. The enquiry form is now the next functionality item; check the PRD and confirm the intended form fields and submission destination before implementing. After the form, return to the homepage redesign. All five image assets and prompt descriptions are in the repo; the four latest prompt descriptions were reconstructed from the supplied images because the exact Gemini wording was not provided. The WhatsApp number remains only in ignored `.env.local` and Vercel environment settings. Approved monthly fees: WAEC ₦30,000, JAMB ₦15,000, Post-UTME ₦12,000.
 
 ## Tool-switch prompt (paste into a new tool)
 > Read PRD.md, design.md, CLAUDE.md and phases.md. Check STATUS to see where we stopped, update it, and continue with the next unticked item. Plan first and wait for my "go".
@@ -60,8 +60,8 @@
 
 ## Phase 4: Register button and enquiry form
 - [x] Register button opens WhatsApp with the approved prefilled message using `NEXT_PUBLIC_WHATSAPP_NUMBER` (production link and phone test confirmed by user)
-- [x] Enquiry form explicitly deferred by the user; it is not present on the website and must not be built unless requested
-**Checklist:** Register button opens WhatsApp correctly on a phone; the enquiry form remains a later addition.
+- [ ] Build enquiry form (queued by the user as the next functionality item on 3 December 2026; confirm fields and submission destination from the PRD/client instructions before implementation)
+**Checklist:** Register button opens WhatsApp correctly on a phone; enquiry form remains to be built.
 
 ## Phase 5: Imagery (DONE)
 - [x] Save the user-provided Home hero prompt in `image-prompts.md`
@@ -76,15 +76,15 @@
 - [x] Write `chatbot-faq.md` from PRD section 8 using only documented facts
 - [x] Create a Botpress bot; add `chatbot-faq.md` as a Knowledge Base source and set up the Autonomous Node instructions from PRD section 8, including the NEVER RULES
 - [x] Embed Botpress Webchat on the site; push, confirm live
-- [ ] Save screenshots of the planned chatbot test answers, including a score-promise refusal and a complaint or special-needs handoff (seven emulator questions were previously answered; screenshot evidence remains outstanding)
-**Checklist:** answers the 8 questions; refuses score promises; hands over complaints and special needs.
+- [x] Save screenshots of the planned chatbot test answers, including a score-promise refusal and a complaint or special-needs handoff (user confirmed Phase 6 checks complete on 3 December 2026)
+**Checklist:** answers the 8 questions; refuses score promises; hands over complaints and special needs. User confirmed the checks are complete.
 
 ## Phase 7: Testing (before anyone else sees it)
-- [ ] Self-test 1: every section, every button, on phone and laptop
-- [ ] Fix problems one at a time; push after each
-- [ ] Self-test 2: repeat from the top
-- [ ] Teammates test and are told to be harsh; collect tiny details; fix
-**Checklist:** every item in PRD "Definition of done" is ticked.
+- [x] Self-test 1: every section, every button, on phone and laptop (user confirmed Phase 7 complete on 3 December 2026)
+- [x] Fix problems one at a time; push after each (user confirmed Phase 7 complete on 3 December 2026)
+- [x] Self-test 2: repeat from the top (user confirmed Phase 7 complete on 3 December 2026)
+- [x] Teammates test and are told to be harsh; collect tiny details; fix (user confirmed Phase 7 complete on 3 December 2026)
+**Checklist:** every item in PRD "Definition of done" is ticked, per the user's confirmation on 3 December 2026.
 
 ## Phase 8: Hand-in and demo prep
 - [x] Final live link confirmed on a phone (user confirmed the latest site works on a phone)
