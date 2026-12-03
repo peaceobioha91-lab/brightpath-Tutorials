@@ -1,15 +1,9 @@
-import { Geist } from 'next/font/google'
 import type { Metadata } from 'next'
 import { SiteFooter } from '../components/site-footer'
 import { SiteHeader } from '../components/site-header'
 import { BotpressWebchat } from '../components/botpress-webchat'
+import { ScrollReveal } from '../components/scroll-reveal'
 import './globals.css'
-
-const sansFont = Geist({
-  subsets: ['latin'],
-  weight: 'variable',
-  variable: '--font-geist-sans',
-})
 
 export const metadata: Metadata = {
   title: {
@@ -26,7 +20,15 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={sansFont.variable}>
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+      <body>
         <a className="skip-link" href="#main-content">
           Skip to content
         </a>
@@ -34,6 +36,7 @@ export default function RootLayout({
         {children}
         <SiteFooter />
         <BotpressWebchat />
+        <ScrollReveal />
       </body>
     </html>
   )
