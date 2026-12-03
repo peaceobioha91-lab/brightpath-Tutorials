@@ -8,19 +8,19 @@
 **Personality:** modern, premium, professional, welcoming, and trustworthy. The site should feel polished and distinctive—not like a generic school website.
 
 ## Colour palette
-Deep purple and lavender are the primary brand colours, consistent with the Botpress chatbot and supplied classroom images. Use white for supporting surfaces and reserve gold for small, deliberate accents.
+Use a dark purple base throughout the site, with lavender as the only accent. Do not use white, gold, blue, or other colors in the interface.
 
 | Name | Hex | Use |
 |---|---|---|
-| Deep Purple | `oklch(0.3 0.14 300)` | Brand colour for headings, body text, navigation, and primary buttons |
-| Lilac Paper | `oklch(0.96 0.02 305)` | Soft section and card surfaces; pair with Deep Purple text |
-| White | `oklch(1 0 0)` | Main page and card background; pair with Deep Purple text |
-| Soft Lavender | `oklch(0.87 0.045 300)` | Subtle borders and dividers only; not text or the sole indicator of state/focus |
-| Gold | `oklch(0.48 0.1 72)` | Sparing accent for a small highlight or icon; avoid using it for homepage eyebrows and number chips |
+| Page background | `#140B24` | Site background |
+| Card surface | `#1E1433` | Cards, panels, header, and footer |
+| Border | `#3A2A5C` | 1px card and section outlines |
+| Headings | `#E8E0FA` | Headings and prominent text |
+| Body text | `#A89BC4` | Paragraphs, navigation, and supporting text |
+| Lavender accent | `#C9B8F5` | Buttons, number badges, and small uppercase labels |
+| Button text | `#2A1B4D` | Text on lavender buttons and badges |
 
-Keep text Deep Purple on White or Lilac Paper. Gold is only for small labels and icons. Soft Lavender is decorative and must not be the only way to communicate meaning or focus.
-
-Offer both light and dark themes. Use the same purple/lavender identity in both, with readable contrast and saved user preference.
+Use the dark theme throughout. Keep body and heading text readable against the page and card surfaces. Use lavender only for buttons, number badges, and small uppercase labels.
 
 ## Typography
 Use Inter consistently across the site for headings, body text, navigation, buttons, and the footer logo:
@@ -41,17 +41,16 @@ Mobile-first sizes; scale headings up on wider screens while keeping the hierarc
 Keep paragraphs comfortably readable, with line lengths around 70 characters or fewer.
 
 ## Logo concept
-Use the agreed concept: an open book with a rising sun emerging from it and an upward path integrated into the symbol. It should communicate learning, growth, direction, and achievement. Keep the mark simple and recognisable at small sizes, suitable for the website header, footer, and other brand materials. It should remain legible in a single-colour Deep Purple version; a small Gold sun detail may be used sparingly.
+Use the agreed concept: an open book with a rising sun emerging from it and an upward path integrated into the symbol. It should communicate learning, growth, direction, and achievement. Keep the mark simple and recognisable at small sizes, suitable for the website header, footer, and other brand materials. Use the specified lavender accent for the sun detail.
 
 ## Layout, surfaces, and controls
 - Design mobile-first at 360px wide; interactive targets should be at least 44px tall/wide.
 - Use a spacing scale of 8, 16, 24, 40, and 64px. Prefer flexible layouts and vary section composition rather than repeating identical card grids.
-- Use restrained 10px corners for cards and buttons. Keep shadows minimal; use a subtle 1px Soft Blue border where appropriate.
-- Primary buttons use a Deep Purple background with White text. Secondary buttons use a White background with Deep Purple text. Keep labels direct and clear, such as “Register”, “Chat with us”, and “Get directions”.
-- Keep body text Deep Purple on White or Lilac Paper surfaces. Use Gold only where its contrast remains clear; do not use Soft Lavender as text.
+- Use rounded corners and 1px borders in the specified dark palette. Primary buttons use lavender with dark purple text. Keep labels direct and clear, such as “Register”, “Chat with us”, and “Get directions”.
+- Keep body text `#A89BC4` on the page and card surfaces.
 
 ## Signature layout
-Present the timetable like a printed exam timetable: an orderly, easy-to-scan grid with clear day and programme labels. Use Deep Purple, Lilac Paper, and White for its structure.
+Present the timetable like a printed exam timetable: an orderly, easy-to-scan grid with clear day and programme labels using the dark palette.
 
 ## Homepage hero
 Use the supplied classroom photo in the homepage hero. Animate a gentle 6% image zoom over 20 seconds, looping smoothly; keep the headline and main action readable. As visitors scroll, reveal sections and cards with a short, subtle rise and fade. Other class photos may have subtle hover motion. Disable non-essential motion for reduced-motion preferences. Avoid busy or constant decorative movement.
