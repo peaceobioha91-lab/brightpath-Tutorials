@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { BrandMark } from './brand-mark'
 import { RegisterLink } from './register-link'
-import { siteNavigationLinks } from './site-navigation-links'
+import { FooterNavigation } from './footer-navigation'
 
 export function SiteFooter() {
   const whatsappNumber = (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? '').replace(/\D/g, '')
@@ -47,17 +47,7 @@ export function SiteFooter() {
           <RegisterLink className="site-footer__register" />
         </div>
 
-        <nav aria-label="Footer navigation">
-          <ul className="site-footer__nav-list">
-            {siteNavigationLinks.map((item) => (
-              <li key={item.href}>
-                <Link className="site-footer__link" href={item.href}>
-                  {item.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </nav>
+        <FooterNavigation />
       </div>
       <div className="site-footer__bottom">
         <p>BrightPath Tutorials</p>
