@@ -2,7 +2,7 @@
 
 import { useState, type FormEvent } from 'react'
 
-type EnquiryField = 'name' | 'phone' | 'programme' | 'classLevel'
+type EnquiryField = 'name' | 'phone' | 'programme'
 type EnquiryErrors = Partial<Record<EnquiryField, string>>
 
 export function EnquiryForm() {
@@ -16,7 +16,6 @@ export function EnquiryForm() {
     const name = String(values.get('name') ?? '').trim()
     const phone = String(values.get('phone') ?? '').trim()
     const programme = String(values.get('programme') ?? '').trim()
-    const classLevel = String(values.get('classLevel') ?? '').trim()
     const nextErrors: EnquiryErrors = {}
 
     if (!name) nextErrors.name = 'Enter the student or parent name.'
@@ -25,7 +24,6 @@ export function EnquiryForm() {
       nextErrors.phone = 'Enter a valid phone number.'
     }
     if (!programme) nextErrors.programme = 'Choose a programme.'
-    if (!classLevel) nextErrors.classLevel = 'Enter the class level.'
 
     setErrors(nextErrors)
     setSubmitError('')
@@ -41,7 +39,6 @@ export function EnquiryForm() {
       `Student/parent name: ${name}`,
       `Phone number: ${phone}`,
       `Programme: ${programme}`,
-      `Class level: ${classLevel}`,
     ].join('\n')
 
     window.open(`https://wa.me/2349049550642?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer')
@@ -73,11 +70,6 @@ export function EnquiryForm() {
           <option value="Post-UTME">Post-UTME</option>
         </select>
         {errors.programme && <p className="enquiry-form__error" id="enquiry-programme-error">{errors.programme}</p>}
-      </div>
-      <div className="enquiry-form__field">
-        <label htmlFor="enquiry-classLevel">Class level</label>
-        <input id="enquiry-classLevel" name="classLevel" required aria-invalid={Boolean(errors.classLevel)} aria-describedby={errors.classLevel ? 'enquiry-classLevel-error' : undefined} onChange={() => clearError('classLevel')} />
-        {errors.classLevel && <p className="enquiry-form__error" id="enquiry-classLevel-error">{errors.classLevel}</p>}
       </div>
       {submitError && <p className="enquiry-form__summary" role="alert">{submitError}</p>}
       <button className="register-button" type="submit">Send enquiry on WhatsApp</button>
