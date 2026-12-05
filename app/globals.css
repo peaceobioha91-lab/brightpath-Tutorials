@@ -561,6 +561,10 @@
   padding: var(--space-4) 0 var(--space-2);
 }
 
+.mobile-register {
+  display: none;
+}
+
 .site-footer__inner,
 .site-footer__bottom {
   width: min(100% - 2rem, 80rem);
@@ -1675,30 +1679,35 @@
   scroll-margin-top: 6rem;
 }
 
-.faq-item:nth-child(even) {
+.faq-item--alternate {
   background: var(--lilac-paper);
 }
 
-.faq-item summary {
+.faq-item__heading {
+  margin: 0;
+}
+
+.faq-item__trigger {
   display: flex;
   min-height: 3.5rem;
+  width: 100%;
   align-items: center;
   justify-content: space-between;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
   gap: var(--space-2);
-  color: var(--deep-purple);
+  color: var(--heading-text);
   cursor: pointer;
+  font: inherit;
   font-size: 1rem;
   font-weight: 700;
   line-height: 1.45;
-  list-style: none;
   padding: 0.75rem 1rem;
+  text-align: left;
 }
 
-.faq-item summary::-webkit-details-marker {
-  display: none;
-}
-
-.faq-item summary::after {
+.faq-item__trigger::after {
   flex: 0 0 auto;
   color: var(--heading-text);
   content: '+';
@@ -1706,13 +1715,17 @@
   line-height: 1;
 }
 
-.faq-item[open] summary::after {
+.faq-item__trigger[aria-expanded='true']::after {
   content: '−';
 }
 
 .faq-item__answer {
   border-top: 1px solid var(--soft-lavender);
   padding: 0.75rem 1rem 1rem;
+}
+
+.faq-item__answer[hidden] {
+  display: none;
 }
 
 .faq-item__answer p {
@@ -1726,6 +1739,79 @@
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 0.15em;
+}
+
+.enquiry-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  padding: clamp(1rem, 4vw, 1.5rem);
+}
+
+.enquiry-form__field {
+  display: grid;
+  align-content: start;
+  gap: 0.375rem;
+}
+
+.enquiry-form__field label {
+  color: var(--heading-text);
+  font-size: var(--type-small);
+  font-weight: 700;
+}
+
+.enquiry-form__field input,
+.enquiry-form__field select {
+  width: 100%;
+  min-height: 2.75rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--page-background);
+  color: var(--heading-text);
+  font: inherit;
+  font-size: 1rem;
+  padding: 0.625rem 0.75rem;
+}
+
+.enquiry-form__field input[aria-invalid='true'],
+.enquiry-form__field select[aria-invalid='true'] {
+  border-color: var(--accent);
+}
+
+.enquiry-form__error,
+.enquiry-form__summary {
+  margin: 0;
+  color: var(--accent);
+  font-size: var(--type-small);
+}
+
+.enquiry-form__summary,
+.enquiry-form > .register-button {
+  grid-column: 1 / -1;
+}
+
+.not-found-page {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: var(--space-2);
+}
+
+.not-found-page h1 {
+  font-size: var(--type-h1);
+}
+
+.not-found-page p {
+  margin: 0;
+}
+
+.not-found-page nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
 }
 
 .results-note {
@@ -1889,6 +1975,41 @@
 }
 
 @media (max-width: 47.999rem) {
+  body.has-mobile-register {
+    padding-bottom: 5rem;
+  }
+
+  .mobile-register {
+    position: fixed;
+    z-index: 30;
+    right: 5rem;
+    bottom: max(env(safe-area-inset-bottom), 0.75rem);
+    left: 1rem;
+    display: flex;
+    justify-content: center;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-card);
+    background: var(--page-background);
+    padding: 0.375rem;
+  }
+
+  .mobile-register[hidden] {
+    display: none;
+  }
+
+  .mobile-register__button {
+    width: 100%;
+  }
+
+  .enquiry-form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .enquiry-form__summary,
+  .enquiry-form > .register-button {
+    grid-column: auto;
+  }
+
   .home-approach {
     margin-bottom: var(--space-4);
   }

@@ -5,6 +5,11 @@ export const metadata: Metadata = {
   title: 'Timetable',
   description:
     'See the weekly WAEC, JAMB and Post-UTME preparation timetable at BrightPath Tutorials.',
+  openGraph: {
+    title: 'Timetable | BrightPath Tutorials',
+    description:
+      'See the weekly WAEC, JAMB and Post-UTME preparation timetable at BrightPath Tutorials.',
+  },
 }
 
 const schedule = [

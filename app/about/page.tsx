@@ -6,6 +6,11 @@ export const metadata: Metadata = {
   title: 'About Us',
   description:
     'Learn about BrightPath Tutorials in Uwasota, Benin City, and what to expect when you enquire about a programme.',
+  openGraph: {
+    title: 'About Us | BrightPath Tutorials',
+    description:
+      'Learn about BrightPath Tutorials in Uwasota, Benin City, and what to expect when you enquire about a programme.',
+  },
 }
 
 const learningSteps = [
@@ -75,7 +80,7 @@ export default function AboutPage() {
           <Image
             className="about-hero__image"
             src="/images/about.webp"
-            alt="Illustration of a tutorial class with a tutor teaching students at a whiteboard"
+            alt="Tutor teaching students at a whiteboard in a tutorial class"
             width={1200}
             height={900}
             sizes="(min-width: 48rem) 70vw, 100vw"

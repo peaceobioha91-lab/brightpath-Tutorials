@@ -5,6 +5,11 @@ export const metadata: Metadata = {
   title: 'Programmes',
   description:
     'Compare WAEC, JAMB and Post-UTME preparation at BrightPath Tutorials, including duration, monthly fees and subjects.',
+  openGraph: {
+    title: 'Programmes | BrightPath Tutorials',
+    description:
+      'Compare WAEC, JAMB and Post-UTME preparation at BrightPath Tutorials, including duration, monthly fees and subjects.',
+  },
 }
 
 const waecSubjects = [

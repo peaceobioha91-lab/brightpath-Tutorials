@@ -1,11 +1,17 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { RegisterLink } from '../../components/register-link'
+import { EnquiryForm } from '../../components/enquiry-form'
 
 export const metadata: Metadata = {
   title: 'Fees and Registration',
   description:
     'See BrightPath Tutorials’ monthly preparation fees and how to start a registration enquiry in Uwasota, Benin City.',
+  openGraph: {
+    title: 'Fees and Registration | BrightPath Tutorials',
+    description:
+      'See BrightPath Tutorials’ monthly preparation fees and how to start a registration enquiry in Uwasota, Benin City.',
+  },
 }
 
 const programmes = [
@@ -104,6 +110,14 @@ export default function FeesRegistrationPage() {
             ))}
           </ol>
           <RegisterLink className="fees-registration-process__register" />
+        </section>
+
+        <section className="fees-registration-section fees-registration-enquiry" id="enquiry" aria-labelledby="enquiry-title">
+          <div className="fees-registration-section__heading">
+            <p className="home-eyebrow">Registration enquiry</p>
+            <h2 id="enquiry-title">Send an enquiry</h2>
+          </div>
+          <EnquiryForm />
         </section>
       </div>
     </main>

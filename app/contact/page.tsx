@@ -1,10 +1,16 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { FaqAccordion } from '../../components/faq-accordion'
 
 export const metadata: Metadata = {
   title: 'FAQs and Location',
   description:
     'Find answers about BrightPath Tutorials programmes, class schedules, fees, learning approach and location in Benin City.',
+  openGraph: {
+    title: 'FAQs and Location | BrightPath Tutorials',
+    description:
+      'Find answers about BrightPath Tutorials programmes, class schedules, fees, learning approach and location in Benin City.',
+  },
 }
 
 const questions = [
@@ -108,14 +114,7 @@ export default function ContactPage() {
             <p className="home-eyebrow">Frequently asked questions</p>
             <h2 id="faq-title">Answers for students and families</h2>
           </div>
-          <div className="faq-list">
-            {questions.map((item, index) => (
-              <details className="faq-item" key={item.question} open={index === 0}>
-                <summary>{item.question}</summary>
-                <div className="faq-item__answer"><p>{item.answer}</p></div>
-              </details>
-            ))}
-          </div>
+          <FaqAccordion questions={questions} />
         </section>
 
         <section className="location-panel" id="location" aria-labelledby="location-title">

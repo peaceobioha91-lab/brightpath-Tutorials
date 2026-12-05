@@ -5,6 +5,13 @@ import { RegisterLink } from '../components/register-link'
 
 export const metadata: Metadata = {
   title: 'BrightPath Tutorials',
+  description:
+    'WAEC, JAMB and Post-UTME preparation in Uwasota, Benin City, with classroom teaching, past questions and mock exams.',
+  openGraph: {
+    title: 'BrightPath Tutorials',
+    description:
+      'WAEC, JAMB and Post-UTME preparation in Uwasota, Benin City, with classroom teaching, past questions and mock exams.',
+  },
 }
 
 export default function HomePage() {
@@ -16,7 +23,7 @@ export default function HomePage() {
             <Image
               className="home-hero__image"
               src="/images/hero.webp"
-              alt="AI-generated photo-style image of a tutor teaching students in a modern tutorial centre"
+              alt="Tutor teaching students at a whiteboard in a modern tutorial centre"
               fill
               preload
               sizes="100vw"
@@ -79,7 +86,7 @@ export default function HomePage() {
                 <Image
                   className="home-programme-card__image"
                   src="/images/waec.webp"
-                  alt="AI-generated photo-style image of students writing in a tutorial class"
+                  alt="Students writing at desks during a tutorial class"
                   width={1200}
                   height={900}
                   sizes="(min-width: 48rem) 25vw, 100vw"
@@ -97,7 +104,7 @@ export default function HomePage() {
                 <Image
                   className="home-programme-card__image"
                   src="/images/jamb-cbt.webp"
-                  alt="AI-generated photo-style image of students practising on computers in a tutorial class"
+                  alt="Students practising on computers in a tutorial class"
                   width={1200}
                   height={900}
                   sizes="(min-width: 48rem) 25vw, 100vw"
@@ -115,7 +122,7 @@ export default function HomePage() {
                 <Image
                   className="home-programme-card__image"
                   src="/images/post-utme.webp"
-                  alt="AI-generated photo-style image of students studying with a tutor in a tutorial class"
+                  alt="Students studying with a tutor around a table in a tutorial class"
                   width={1200}
                   height={900}
                   sizes="(min-width: 48rem) 25vw, 100vw"

@@ -3,6 +3,7 @@ import { SiteFooter } from '../components/site-footer'
 import { SiteHeader } from '../components/site-header'
 import { BotpressWebchat } from '../components/botpress-webchat'
 import { ScrollReveal } from '../components/scroll-reveal'
+import { MobileRegister } from '../components/mobile-register'
 import './globals.css'
 
 export const metadata: Metadata = {
@@ -11,6 +12,13 @@ export const metadata: Metadata = {
     template: '%s | BrightPath Tutorials',
   },
   description: 'BrightPath Tutorials',
+  openGraph: {
+    type: 'website',
+    locale: 'en_NG',
+    siteName: 'BrightPath Tutorials',
+    title: 'BrightPath Tutorials',
+    description: 'BrightPath Tutorials in Uwasota, Benin City, Edo State, Nigeria.',
+  },
 }
 
 export default function RootLayout({
@@ -34,9 +42,29 @@ export default function RootLayout({
         </a>
         <SiteHeader />
         {children}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'EducationalOrganization',
+              name: 'BrightPath Tutorials',
+              address: {
+                '@type': 'PostalAddress',
+                streetAddress: 'Opposite St. Patrick Catholic Church, Uwasota',
+                addressLocality: 'Benin City',
+                addressRegion: 'Edo State',
+                addressCountry: 'Nigeria',
+              },
+              telephone: '+2349049550642',
+              email: 'peaceobioha91@gmail.com',
+            }),
+          }}
+        />
         <SiteFooter />
         <BotpressWebchat />
         <ScrollReveal />
+        <MobileRegister />
       </body>
     </html>
   )

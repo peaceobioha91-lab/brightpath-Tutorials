@@ -4,6 +4,11 @@ export const metadata: Metadata = {
   title: 'Teachers',
   description:
     'Meet the BrightPath Tutorials teaching team and see the WAEC, JAMB and Post-UTME subjects assigned to each tutor.',
+  openGraph: {
+    title: 'Teachers | BrightPath Tutorials',
+    description:
+      'Meet the BrightPath Tutorials teaching team and see the WAEC, JAMB and Post-UTME subjects assigned to each tutor.',
+  },
 }
 
 const tutors = [
