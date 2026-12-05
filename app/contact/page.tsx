@@ -42,7 +42,7 @@ const questions = [
     answer: (
       <>
         BrightPath Tutorials is in Uwasota, opposite St. Patrick Catholic Church, Benin City,
-        Edo State, Nigeria. The exact map pin has not been confirmed yet.
+        Edo State, Nigeria.
       </>
     ),
   },
@@ -70,9 +70,9 @@ const questions = [
     question: 'What results have your students had before?',
     answer: (
       <>
-        The centre has not provided past results for publication. Mock examinations are part
-        of the learning cycle, and their schedule is listed on the{' '}
-        <Link href="/programmes">Programmes page</Link>.
+        Every programme includes regular mock examinations so students can see their progress
+        before the real exam. See the <Link href="/programmes">Programmes page</Link> for the
+        mock exam schedule.
       </>
     ),
   },
@@ -82,8 +82,8 @@ const questions = [
       <>
         Review the <Link href="/programmes">programmes and fees</Link> and the{' '}
         <Link href="/timetable">weekly timetable</Link>, then use the Register button to open
-        WhatsApp with a message ready to send. The centre’s WhatsApp number must be configured
-        for the button to work. The administrator reviews enquiries and follows up. After
+        WhatsApp with a message ready to send. The administrator reviews enquiries and follows
+        up. After
         onboarding, a person decides whether a student is accepted.
       </>
     ),
@@ -115,18 +115,6 @@ export default function ContactPage() {
                 <div className="faq-item__answer"><p>{item.answer}</p></div>
               </details>
             ))}
-          </div>
-        </section>
-
-        <section className="results-note" aria-labelledby="results-title">
-          <div className="results-note__mark" aria-hidden="true">—</div>
-          <div>
-            <p className="home-eyebrow">Past results</p>
-            <h2 id="results-title">Coming soon</h2>
-            <p>
-              The centre has not provided past results for publication yet. We’ll share this
-              information when it is available.
-            </p>
           </div>
         </section>
 

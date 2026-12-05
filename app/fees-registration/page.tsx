@@ -5,7 +5,7 @@ import { RegisterLink } from '../../components/register-link'
 export const metadata: Metadata = {
   title: 'Fees and Registration',
   description:
-    'See BrightPath Tutorials’ approved monthly preparation fees and how to start a registration enquiry in Uwasota, Benin City.',
+    'See BrightPath Tutorials’ monthly preparation fees and how to start a registration enquiry in Uwasota, Benin City.',
 }
 
 const programmes = [
@@ -45,7 +45,7 @@ export default function FeesRegistrationPage() {
           <p className="page-heading__eyebrow">BrightPath Tutorials</p>
           <h1 id="fees-registration-title">Fees and Registration</h1>
           <p className="fees-registration-intro">
-            Compare the approved monthly fees, then see how to start a registration enquiry.
+            Compare the monthly fees, then see how to start a registration enquiry.
             Each preparation programme runs in a 12-week cycle.
           </p>
           <span className="page-heading__accent" aria-hidden="true" />
@@ -53,7 +53,7 @@ export default function FeesRegistrationPage() {
 
         <section className="fees-registration-section" id="fees" aria-labelledby="fees-title">
           <div className="fees-registration-section__heading">
-            <p className="home-eyebrow">Approved monthly fees</p>
+            <p className="home-eyebrow">Monthly fees</p>
             <h2 id="fees-title">Choose the preparation programme</h2>
             <p>All three programmes run in 12-week cycles.</p>
             <p>Pay by bank transfer or cash at the centre. The administrator will share the details.</p>

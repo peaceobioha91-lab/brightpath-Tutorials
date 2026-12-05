@@ -46,7 +46,7 @@ BrightPath Tutorials is in Uwasota, opposite St. Patrick Catholic Church, Benin 
 
 ### 5. How long does the tutorial run, and what are the payment plans?
 
-Each preparation programme runs for 12 weeks. The approved monthly fees are:
+Each preparation programme runs for 12 weeks. The monthly fees are:
 
 - WAEC Preparation: ₦30,000 per month
 - JAMB Preparation: ₦15,000 per month
@@ -60,7 +60,7 @@ Lessons include classroom teaching, past-question practice, revision, and mock e
 
 ### 7. What results have your students had before?
 
-BrightPath Tutorials has not provided past results to share. The programmes include mock examinations for practice, but no exam scores or outcomes have been provided.
+Every programme includes regular mock examinations so students can see their progress before the real exam. See the Programmes page for the mock exam schedule.
 
 ### 8. How do I register?
 

@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'Teachers',
   description:
-    'Meet the BrightPath Tutorials teaching team and see the WAEC and JAMB subjects assigned to each tutor.',
+    'Meet the BrightPath Tutorials teaching team and see the WAEC, JAMB and Post-UTME subjects assigned to each tutor.',
 }
 
 const tutors = [
@@ -12,42 +12,49 @@ const tutors = [
     initials: 'DO',
     waec: ['Mathematics', 'Further Mathematics'],
     jamb: ['Mathematics'],
+    postUtme: ['Mathematics'],
   },
   {
     name: 'Esther Aigbe',
     initials: 'EA',
     waec: ['English Language', 'Literature-in-English'],
     jamb: ['Use of English', 'Literature-in-English'],
+    postUtme: ['English Language', 'Literature-in-English'],
   },
   {
     name: 'Michael Eromosele',
     initials: 'ME',
     waec: ['Biology', 'Agricultural Science'],
     jamb: ['Biology'],
+    postUtme: ['Biology'],
   },
   {
     name: 'Grace Igbinovia',
     initials: 'GI',
     waec: ['Chemistry'],
     jamb: ['Chemistry'],
+    postUtme: ['Chemistry'],
   },
   {
     name: 'Samuel Ekhator',
     initials: 'SE',
     waec: ['Physics'],
     jamb: ['Physics'],
+    postUtme: ['Physics'],
   },
   {
     name: 'Ruth Omoregie',
     initials: 'RO',
     waec: ['Economics', 'Commerce'],
     jamb: ['Economics', 'Commerce'],
+    postUtme: ['Economics'],
   },
   {
     name: 'David Imade',
     initials: 'DI',
     waec: ['Government', 'History'],
     jamb: ['Government'],
+    postUtme: ['Government'],
   },
   {
     name: 'Favour Okon',
@@ -65,9 +72,10 @@ export default function TeachersPage() {
           <p className="home-eyebrow">The teaching team</p>
           <h1 id="teachers-title">The people behind each subject.</h1>
           <p>
-            See which tutors teach each WAEC and JAMB subject, so students and families can
-            understand how the programme is organised.
+            See which tutors teach each WAEC, JAMB and Post-UTME subject, so students and
+            families can understand how the programme is organised.
           </p>
+          <p>Post-UTME classes are taught by the same subject tutors.</p>
         </header>
 
         <section className="teachers-section" aria-labelledby="tutor-list-title">
@@ -107,6 +115,14 @@ export default function TeachersPage() {
                       {tutor.jamb.map((subject) => <li key={subject}>{subject}</li>)}
                     </ul>
                   </section>
+                  {tutor.postUtme && (
+                    <section aria-label={`${tutor.name} Post-UTME subjects`}>
+                      <h4>Post-UTME</h4>
+                      <ul>
+                        {tutor.postUtme.map((subject) => <li key={subject}>{subject}</li>)}
+                      </ul>
+                    </section>
+                  )}
                 </div>
               </article>
             ))}
