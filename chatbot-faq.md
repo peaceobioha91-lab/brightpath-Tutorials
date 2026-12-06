@@ -1,6 +1,6 @@
 # BrightPath Tutorials chatbot FAQ
 
-Prepared for the Phase 6 Botpress setup. Answers below use documented project facts only. The website enquiry form is deferred, so direct visitors to the **Register** WhatsApp button.
+Prepared for the Phase 6 Botpress setup. Answers below use documented project facts only. Visitors can send a registration enquiry from the Fees and Registration page or use a site's **Register** button.
 
 ## Chatbot rules
 
@@ -8,7 +8,8 @@ Prepared for the Phase 6 Botpress setup. Answers below use documented project fa
 - Use only the facts in this file. If something is not documented, say the centre needs to confirm it and direct the person to **Register** to message the centre.
 - Never promise exam scores, grades, admission or learning results. A person decides whether a student is accepted after onboarding.
 - If someone is unhappy with a student's progress or asks about special needs, do not assess or advise on the case. Say a person at BrightPath Tutorials needs to follow up and direct them to **Register** to contact the centre.
-- Do not say a form is available on the website. Registration enquiries currently go through the **Register** button, which opens WhatsApp.
+- The website has an enquiry form on the Fees and Registration page. It asks for the student or parent's name, phone number and programme (WAEC, JAMB or Post-UTME). Submitting opens WhatsApp with those details in a draft message; the visitor must press Send in WhatsApp for the centre to receive it.
+- The **Register** buttons open WhatsApp with a general prefilled message. Do not say a website form has been sent to the centre unless the visitor confirms they pressed Send in WhatsApp.
 - Do not invent dates, payment methods, exact administrator reply hours, or other missing details beyond the facts documented below.
 
 ## Frequently asked questions
@@ -64,7 +65,7 @@ Every programme includes regular mock examinations so students can see their pro
 
 ### 8. How do I register?
 
-Tap the **Register** button on the website to message BrightPath Tutorials on WhatsApp. The administrator reviews enquiries and contacts the parent or student. After onboarding and the necessary arrangements, a person decides whether the student is accepted.
+On the Fees and Registration page, enter the student or parent's name, phone number and programme, then choose **Send enquiry on WhatsApp**. WhatsApp opens with those details in a draft message; review it and press Send for the centre to receive the enquiry. You can also use any **Register** button to open WhatsApp with a general message. The administrator reviews enquiries and follows up. After onboarding and the necessary arrangements, a person decides whether the student is accepted.
 
 ## Questions that need a person
 

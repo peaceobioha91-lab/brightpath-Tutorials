@@ -4,6 +4,7 @@ import { SiteHeader } from '../components/site-header'
 import { BotpressWebchat } from '../components/botpress-webchat'
 import { ScrollReveal } from '../components/scroll-reveal'
 import { MobileRegister } from '../components/mobile-register'
+import { SiteScrollRegion } from '../components/site-scroll-region'
 import './globals.css'
 
 export const metadata: Metadata = {
@@ -41,7 +42,10 @@ export default function RootLayout({
           Skip to content
         </a>
         <SiteHeader />
-        {children}
+        <SiteScrollRegion>
+          {children}
+          <SiteFooter />
+        </SiteScrollRegion>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -61,7 +65,6 @@ export default function RootLayout({
             }),
           }}
         />
-        <SiteFooter />
         <BotpressWebchat />
         <ScrollReveal />
         <MobileRegister />

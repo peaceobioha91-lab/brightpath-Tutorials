@@ -10,15 +10,12 @@ export function MobileRegister() {
     const footer = document.querySelector('.site-footer')
     if (!footer) return
 
-    document.body.classList.add('has-mobile-register')
     const observer = new IntersectionObserver(([entry]) => {
       setIsFooterVisible(entry.isIntersecting)
-      document.body.classList.toggle('has-mobile-register', !entry.isIntersecting)
     })
     observer.observe(footer)
     return () => {
       observer.disconnect()
-      document.body.classList.remove('has-mobile-register')
     }
   }, [])
 

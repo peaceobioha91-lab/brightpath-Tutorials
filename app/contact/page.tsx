@@ -16,6 +16,7 @@ export const metadata: Metadata = {
 const questions = [
   {
     question: 'When do classes start?',
+    searchTerms: '12-week cycle Monday 4 January 2027 Saturday 27 March 2027 start date',
     answer: (
       <>
         Each programme runs in a 12-week cycle. The next 12-week cycle starts Monday 4
@@ -25,6 +26,7 @@ const questions = [
   },
   {
     question: 'Do you have weekend classes?',
+    searchTerms: 'Saturday JAMB Post-UTME Sunday timetable time',
     answer: (
       <>
         Yes. Saturday includes JAMB Practice from 9:00 am to 12:00 pm and Post-UTME
@@ -35,6 +37,7 @@ const questions = [
   },
   {
     question: 'What subjects do you teach?',
+    searchTerms: 'WAEC JAMB Post-UTME English Language Mathematics Biology Chemistry Physics Further Mathematics Agricultural Science Economics Civic Education Geography Government Literature-in-English CRS History Commerce',
     answer: (
       <>
         WAEC, JAMB and Post-UTME subject options are listed on the{' '}
@@ -45,6 +48,7 @@ const questions = [
   },
   {
     question: 'Where are you located?',
+    searchTerms: 'Uwasota St Patrick Catholic Church Benin City Edo State address map directions',
     answer: (
       <>
         BrightPath Tutorials is in Uwasota, opposite St. Patrick Catholic Church, Benin City,
@@ -54,6 +58,7 @@ const questions = [
   },
   {
     question: 'How long does the tutorial run, and what are the payment plans?',
+    searchTerms: '12 weeks ₦30,000 ₦15,000 ₦12,000 fees bank transfer cash centre',
     answer: (
       <>
         Each programme runs for 12 weeks. The monthly fees are ₦30,000 for WAEC Preparation,
@@ -64,6 +69,7 @@ const questions = [
   },
   {
     question: 'How will the tutorial support my child’s learning?',
+    searchTerms: 'classroom teaching past questions revision mock examinations monthly progress',
     answer: (
       <>
         Lessons include classroom teaching, past-question practice, revision and mock
@@ -74,6 +80,7 @@ const questions = [
   },
   {
     question: 'What results have your students had before?',
+    searchTerms: 'mock examinations progress exam results schedule',
     answer: (
       <>
         Every programme includes regular mock examinations so students can see their progress
@@ -84,13 +91,15 @@ const questions = [
   },
   {
     question: 'How do I register?',
+    searchTerms: 'register enquiry form WhatsApp name phone programme send administrator',
     answer: (
       <>
-        Review the <Link href="/programmes">programmes and fees</Link> and the{' '}
-        <Link href="/timetable">weekly timetable</Link>, then use the Register button to open
-        WhatsApp with a message ready to send. The administrator reviews enquiries and follows
-        up. After
-        onboarding, a person decides whether a student is accepted.
+        On the <Link href="/fees-registration#enquiry">Fees and Registration page</Link>, enter
+        the student or parent name, phone number and programme, then choose “Send enquiry on
+        WhatsApp”. WhatsApp opens with those details in a message; review it and press Send for
+        the centre to receive it. You can also use a Register button to open WhatsApp with a
+        general message. The administrator follows up, and a person decides acceptance after
+        onboarding.
       </>
     ),
   },
@@ -114,7 +123,7 @@ export default function ContactPage() {
             <p className="home-eyebrow">Frequently asked questions</p>
             <h2 id="faq-title">Answers for students and families</h2>
           </div>
-          <FaqAccordion questions={questions} />
+          <FaqAccordion questions={questions} searchable />
         </section>
 
         <section className="location-panel" id="location" aria-labelledby="location-title">

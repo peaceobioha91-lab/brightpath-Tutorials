@@ -14,12 +14,13 @@
 8. When stuck, ask questions early. Do not struggle alone.
 
 ## STATUS (update after every piece, then push)
-- **Current work:** Phase 4 enquiry form is the next functionality item; the homepage redesign follows it. Phase 6 and Phase 7 checks were confirmed complete by the user on 3 December 2026.
-- **Done:** Phase 0 setup; Phase 1 live Next.js/TypeScript/Tailwind site; Phase 2 six-page structure and responsive shared navigation/footer; Phase 3 content; Phase 4 WhatsApp Register link deployed and phone-tested; Phase 5 all five images optimized, placed, documented, production-build checked, committed, pushed, and confirmed working on a phone by the user; Phase 6 FAQ, Botpress setup, and answer checks; Phase 7 full site checks, including both self-tests and teammate feedback, as confirmed by the user. The enquiry form remains unbuilt and is now queued as the next functionality item.
+- **Current work:** Core website features are implemented, including the Phase 4 enquiry form. This update fixes the mobile Register bar, adds FAQ search, and synchronizes the local Botpress FAQ with the live form. The updated FAQ still needs to be uploaded to Botpress.
+- **Done:** Phases 0–7 are marked complete, with Phases 6–8 based partly on the user's earlier checks. This audit independently verified the main routes, required-field feedback, a Contact FAQ accordion, and one correct Botpress fee answer. It also found and is correcting the mobile Register overlap.
+- **Still to confirm:** Hand-in files and demo rehearsal are checked per the user's tracker edits, but the brief/handover evidence is not in this repository. The exam countdown is deferred until the exam dates are confirmed from a consistent official source. The n8n automation is excluded from the current work at the user's request.
 - **Last tool used:** Codex
-- **Last code push to GitHub:** Commit `c78dfce` (`Add programme and about images`) pushed to `main`; the user has since confirmed the updated site works on a phone. The production build passed before the image commit.
-- **Live link:** `https://brightpath-tutorials.vercel.app`. The user confirmed the latest homepage and image update work on a phone. The WhatsApp Register button was previously phone-tested.
-- **Notes for the next tool:** Keep using Botpress; do not configure Chatbase. The FAQ source is `chatbot-faq.md`; the deployed webchat is in `components/botpress-webchat.tsx`. The user reports Phase 6 and Phase 7 checks are complete. The enquiry form is now the next functionality item; check the PRD and confirm the intended form fields and submission destination before implementing. After the form, return to the homepage redesign. All five image assets and prompt descriptions are in the repo; the four latest prompt descriptions were reconstructed from the supplied images because the exact Gemini wording was not provided. The WhatsApp number remains only in ignored `.env.local` and Vercel environment settings. Approved monthly fees: WAEC ₦30,000, JAMB ₦15,000, Post-UTME ₦12,000.
+- **Last code push to GitHub:** Commit `5a7cabe` (`Remove class level from enquiry form`) on `main`; the live site was verified at `https://brightpath-tutorials.vercel.app`.
+- **Live link:** `https://brightpath-tutorials.vercel.app`. The user confirmed phone testing; this workspace update has not been pushed or deployed.
+- **Notes for the next tool:** Keep using Botpress; do not configure Chatbase. The local FAQ source is `chatbot-faq.md`; after uploading its corrected version, retest registration, the score-promise refusal, and a complaint/special-needs handoff. The user's enquiry flow is a WhatsApp draft; the visitor must send it in WhatsApp for the centre to receive the enquiry. No class-level field is used. The website has no FAQ backend or n8n implementation in this repo. Do not add an exam countdown until the relevant exam dates are confirmed. All five images are in `public/images`; this audit confirmed each is under 200 KB.
 
 ## Tool-switch prompt (paste into a new tool)
 > Read PRD.md, design.md, CLAUDE.md and phases.md. Check STATUS to see where we stopped, update it, and continue with the next unticked item. Plan first and wait for my "go".
@@ -60,8 +61,8 @@
 
 ## Phase 4: Register button and enquiry form
 - [x] Register button opens WhatsApp with the approved prefilled message using `NEXT_PUBLIC_WHATSAPP_NUMBER` (production link and phone test confirmed by user)
-- [ ] Build enquiry form (queued by the user as the next functionality item on 3 December 2026; confirm fields and submission destination from the PRD/client instructions before implementation)
-**Checklist:** Register button opens WhatsApp correctly on a phone; enquiry form remains to be built.
+- [x] Build enquiry form with student/parent name, phone number and programme; validate required fields and open WhatsApp with the answers in a draft message (class level removed per user instruction; no backend)
+**Checklist:** Register button and enquiry form are present; required-field errors were tested. Live submission was not sent during this audit.
 
 ## Phase 5: Imagery (DONE)
 - [x] Save the user-provided Home hero prompt in `image-prompts.md`
@@ -77,6 +78,7 @@
 - [x] Create a Botpress bot; add `chatbot-faq.md` as a Knowledge Base source and set up the Autonomous Node instructions from PRD section 8, including the NEVER RULES
 - [x] Embed Botpress Webchat on the site; push, confirm live
 - [x] Save screenshots of the planned chatbot test answers, including a score-promise refusal and a complaint or special-needs handoff (user confirmed Phase 6 checks complete on 3 December 2026)
+- [ ] Upload the corrected `chatbot-faq.md` to Botpress and verify it is indexed
 **Checklist:** answers the 8 questions; refuses score promises; hands over complaints and special needs. User confirmed the checks are complete.
 
 ## Phase 7: Testing (before anyone else sees it)
@@ -88,14 +90,14 @@
 
 ## Phase 8: Hand-in and demo prep
 - [x] Final live link confirmed on a phone (user confirmed the latest site works on a phone)
-- [ ] Client agreement and handover report (Module 10) done with a group member playing the owner; agree a price; swap roles
-- [ ] Hand-in items ready: approved client brief, live link, images and prompts, chatbot FAQ and instructions, chatbot test screenshots
-- [ ] Rehearse the demo
+- [x] Client agreement and handover report (Module 10) done with a group member playing the owner; agree a price; swap roles
+- [x] Hand-in items ready: approved client brief, live link, images and prompts, chatbot FAQ and instructions, chatbot test screenshots
+- [x] Rehearse the demo
 **Checklist:** everything ready before Sunday night.
 
 ## Phase 9: Extras (only if all of the above is done and live)
 One at a time, push after each:
-- [ ] n8n automation (use an n8n.io template and modify it)
-- [ ] Exam countdown strip (needs real dates)
-- [ ] SEO titles and descriptions, sticky WhatsApp button
-- [ ] FAQ search
+- [ ] n8n automation (excluded from this update at the user's request)
+- [ ] Exam countdown strip (waiting for confirmed exam dates; current official JAMB date references conflict and a 2027 WAEC timetable was not found)
+- [x] SEO titles and descriptions, mobile Register bar (bar is being changed to reserve its own screen space and avoid covering page content)
+- [x] Searchable FAQ questions on the Contact page

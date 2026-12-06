@@ -29,7 +29,7 @@ const registrationSteps = [
   {
     number: '02',
     title: 'Send a WhatsApp enquiry',
-    description: 'Tap Register to message BrightPath Tutorials. The button opens WhatsApp with a prepared message.',
+    description: 'Fill in the enquiry form. WhatsApp opens with your details in a draft message for you to review and send.',
   },
   {
     number: '03',
